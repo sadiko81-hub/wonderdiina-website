@@ -1,0 +1,11 @@
+# En-têtes HTTP — à utiliser sur Netlify / Cloudflare Pages (fichier "_headers").
+# Sur GitHub Pages ces en-têtes ne peuvent pas être définis :
+# passer par Cloudflare > Rules > Transform Rules > Modify Response Header.
+
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://formspree.io

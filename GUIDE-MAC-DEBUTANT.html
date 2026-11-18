@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide Mac débutant — Site Wonderdiina</title>
+<style>
+  :root{--ink:#2a2521;--soft:#5b5249;--line:#e6dbcd;--cream:#fbf7f1;--sand:#f0e7da;--clay:#8a4d2b;--olive:#47543a;--ok:#37624a;--bad:#9d3d34}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:840px;margin:0 auto;padding:0 20px 80px}
+  header{background:var(--olive);color:#fff;padding:38px 20px 32px}
+  header .in{max-width:840px;margin:0 auto}
+  header h1{font-family:Georgia,serif;font-size:31px;margin:0 0 8px;line-height:1.2}
+  header p{margin:0;color:#e4e9dd;font-size:16px}
+  h2.step{font-family:Georgia,serif;font-size:23px;margin:38px 0 0;padding-top:22px;border-top:1px solid var(--line);display:flex;align-items:center;gap:12px}
+  h2.step .n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--olive);color:#fff;font-family:-apple-system,sans-serif;font-weight:700;font-size:17px}
+  h3{font-family:Georgia,serif;font-size:19px;margin:22px 0 6px}
+  p{margin:12px 0}
+  code{background:var(--sand);padding:2px 7px;border-radius:5px;font:14.5px ui-monospace,Menlo,Consolas,monospace}
+  pre{background:#241f1c;color:#f2e9dd;padding:14px 18px;border-radius:10px;overflow-x:auto;font:14.5px/1.7 ui-monospace,Menlo,Consolas,monospace;margin:12px 0}
+  pre code{background:none;padding:0;color:inherit;font-size:14.5px}
+  .kbd{display:inline-block;font:13px ui-monospace,Menlo,monospace;background:#fff;border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:1px 7px;white-space:nowrap}
+  .click{display:inline-block;background:var(--sand);border:1px solid var(--line);border-radius:6px;padding:1px 8px;font-size:15px;font-weight:600;white-space:nowrap}
+  .check{background:#f5faf6;border-left:4px solid var(--ok);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:15.5px}
+  .warn{background:#fdf6f4;border-left:4px solid var(--bad);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:15.5px}
+  .tip{background:#fbf3eb;border-left:4px solid var(--clay);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:15.5px}
+  .check b{color:var(--ok)}
+  ol,ul{padding-left:24px;margin:10px 0}
+  li{margin:8px 0}
+  .win{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+  .win .bar{display:flex;gap:6px;margin-bottom:10px}
+  .win .bar i{width:11px;height:11px;border-radius:50%;background:#e0d5c8;display:block}
+  .win .line{font:13.5px ui-monospace,Menlo,monospace;color:var(--soft);background:#faf6f0;border-radius:6px;padding:8px 10px;margin:6px 0}
+  .win .line b{color:var(--ink)}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:var(--sand);font-size:12.5px;text-transform:uppercase;letter-spacing:.5px;color:var(--soft)}
+  footer{margin-top:50px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <h1>Guide Mac — pour débutant</h1>
+  <p>Chaque clic est indiqué. Tu n'as jamais fait ça ? C'est normal, on avance doucement.</p>
+</div></header>
+
+<div class="wrap">
+
+  <div class="tip">
+    <strong>Réponse à tes trois questions, en 3 lignes :</strong>
+    <ol style="margin:8px 0 0">
+      <li><strong>Ton e-mail :</strong> parfait, `wonderdiina@gmail.com` est déjà installé. On n'y touche plus.</li>
+      <li><strong>Le dossier à télécharger :</strong> c'est <code>wonderdiina-livraison.zip</code> (14 Mo) — la marche à suivre est en haut de cette page, section « Où cliquer ».</li>
+      <li><strong>Le terminal :</strong> OUI, dans VS Code. On l'ouvre avec <span class="kbd">⌃</span><span class="kbd">`</span> (voir étape 4).</li>
+    </ol>
+  </div>
+
+  <h2 class="step"><span class="n">1</span>Télécharger le dossier</h2>
+  <p>Dans cette conversation, cherche le fichier <strong><code>wonderdiina-livraison.zip</code></strong> et clique dessus. Safari le télécharge dans ton dossier <strong>Téléchargements</strong>.</p>
+  <p>Puis :</p>
+  <ol>
+    <li>Ouvre le <strong>Finder</strong> (l'icône bleue avec un visage souriant, tout à gauche du Dock).</li>
+    <li>Dans la colonne de gauche, clique sur <span class="click">Téléchargements</span>.</li>
+    <li>Tu vois <strong>wonderdiina-livraison.zip</strong>. <strong>Double-clique dessus.</strong></li>
+    <li>Un dossier <strong>wonderdiina-livraison</strong> apparaît à côté. Tu peux supprimer le .zip, il ne sert plus.</li>
+  </ol>
+  <div class="warn"><strong>Ne travaille jamais à l'intérieur du .zip.</strong> Il faut le double-clic pour l'extraire, sinon tes modifications ne seront pas enregistrées.</div>
+  <div class="check"><b>Vérification :</b> dans le dossier extrait, tu vois <code>wonderdiina-v2</code>, <code>captures</code>, <code>audit-wonderdiina</code> et 4 fichiers de guide.</div>
+
+  <h2 class="step"><span class="n">2</span>Voir le site tout de suite (sans rien installer)</h2>
+  <ol>
+    <li>Ouvre le dossier <code>wonderdiina-v2</code>.</li>
+    <li>Trouve le fichier <strong><code>apercu.html</code></strong>.</li>
+    <li><strong>Double-clique dessus.</strong> Safari s'ouvre et affiche ton nouveau site.</li>
+  </ol>
+  <p>Tu peux cliquer sur « Personnaliser » sur un produit, ouvrir le panier, changer la quantité. Tout fonctionne.</p>
+  <div class="check"><b>Vérification :</b> tu vois ton logo en haut à gauche, la grande photo, les produits, la FAQ. <strong>Si oui, tout le reste n'est que du bonus.</strong></div>
+  <div class="tip">Garde cette page ouverte : c'est ta référence. Dès que tu doutes, reviens ici.</div>
+
+  <h2 class="step"><span class="n">3</span>Vérifier que Python est bien installé</h2>
+  <p>Tu as déjà installé Python et redémarré le Mac : parfait. Maintenant on vérifie qu'il est bien là.</p>
+  <p><strong>Ouvre le Terminal de ton Mac :</strong></p>
+  <ul>
+    <li>Appuie sur <span class="kbd">⌘</span> + <span class="kbd">Espace</span> (la recherche Spotlight s'ouvre)</li>
+    <li>Tape <strong>Terminal</strong></li>
+    <li>Appuie sur <span class="kbd">Entrée</span></li>
+  </ul>
+  <p>Une fenêtre blanche ou noire s'ouvre avec du texte. Colle ceci et appuie sur <span class="kbd">Entrée</span> :</p>
+  <pre><code>python3 --version</code></pre>
+  <div class="check"><b>Vérification :</b> une ligne du type <code>Python 3.12.4</code> s'affiche. <br>
+  Si tu vois <code>Python 3.9.x</code>, c'est bon aussi.</div>
+  <div class="warn">Si tu vois <code>command not found: python3</code> : Python ne s'est pas installé au bon endroit. Retourne sur <strong>python.org/downloads</strong>, reprends le fichier <code>.pkg</code> pour Mac, installe, redémarre, puis reviens ici.</div>
+
+  <h2 class="step"><span class="n">4</span>Ouvrir le terminal <em>dans VS Code</em> (la question que tu posais)</h2>
+  <p>Il existe deux terminaux : celui du Mac (étape 3) et celui de VS Code. <strong>Pour travailler sur le site, on utilise celui de VS Code.</strong></p>
+
+  <h3>4.1 — Installer VS Code (si ce n'est pas fait)</h3>
+  <ol>
+    <li>Va sur <strong>code.visualstudio.com</strong></li>
+    <li>Clique le bouton <span class="click">Download for macOS</span> (choisis « Apple Silicon » si ton Mac est récent, sinon « Intel »)</li>
+    <li>Ouvre le fichier téléchargé : une fenêtre s'ouvre avec une icône bleue « Visual Studio Code »</li>
+    <li><strong>Glisse cette icône dans le dossier Applications</strong> (à côté de la fenêtre, dans la colonne de gauche)</li>
+    <li>Ouvre <strong>Applications</strong> et double-clique sur <strong>Visual Studio Code</strong> (autorise l'ouverture si macOS le demande)</li>
+  </ol>
+
+  <h3>4.2 — Ouvrir le dossier du projet</h3>
+  <ol>
+    <li>Dans VS Code, menu tout en haut : <span class="click">File</span> → <span class="click">Open Folder…</span></li>
+    <li>Dans la fenêtre qui s'ouvre, va dans <strong>Téléchargements</strong> → <strong>wonderdiina-livraison</strong> → clique une fois sur <strong>wonderdiina-v2</strong> pour le sélectionner</li>
+    <li>Clique <span class="click">Open</span></li>
+    <li>Si une question apparaît (« Do you trust the authors? »), clique <span class="click">Yes, I trust the authors</span></li>
+  </ol>
+  <div class="check"><b>Vérification :</b> à gauche, une colonne apparaît avec la liste <code>assets</code>, <code>data</code>, <code>src</code>, <code>en</code>, <code>index.html</code>… C'est le contenu de ton site.</div>
+
+  <h3>4.3 — Ouvrir le terminal de VS Code</h3>
+  <p><strong>Méthode la plus simple (les clics) :</strong></p>
+  <ol>
+    <li>Menu <span class="click">Terminal</span> tout en haut de l'écran</li>
+    <li>Clique <span class="click">New Terminal</span></li>
+  </ol>
+  <p><strong>Méthode rapide (le raccourci) :</strong> <span class="kbd">⌃</span> + <span class="kbd">`</span><br>
+  (la touche <span class="kbd">⌃</span> c'est « control », en bas à gauche du clavier ; <span class="kbd">`</span> c'est l'accent grave, à gauche du 1)</p>
+  <p>Un panneau s'ouvre <strong>en bas</strong> de VS Code. Tu vois quelque chose comme :</p>
+  <div class="win">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <div class="line"><b>wonderdiina-v2</b> — bash — 80×24</div>
+    <div class="line">Last login: … on ttys001</div>
+    <div class="line">wonderdiina-v2 % <b>▌</b></div>
+  </div>
+  <p>Le curseur clignote après le <code>%</code> : c'est là que tu tapes (ou colles) les commandes.</p>
+  <div class="check"><b>Vérification :</b> le terminal affiche le nom du dossier <code>wonderdiina-v2</code> avant le <code>%</code>. C'est la preuve que tu es au bon endroit.</div>
+  <div class="tip"><strong>Comment coller dans le terminal VS Code :</strong> <span class="kbd">⌘</span> + <span class="kbd">V</span>. Puis <span class="kbd">Entrée</span> pour exécuter. Ne tape pas le <code>%</code>, il est déjà là.</div>
+
+  <h2 class="step"><span class="n">5</span>Une seule commande à taper</h2>
+  <p>Colle ceci dans le terminal VS Code, puis appuie sur <span class="kbd">Entrée</span> :</p>
+  <pre><code>python3 tools/verifier-tout.py</code></pre>
+  <p>Il ne se passe rien de dangereux : cette commande <strong>contrôle</strong> ton site et affiche un rapport.</p>
+  <div class="check"><b>Vérification :</b> tu dois lire à la fin :<br>
+  <code>VERDICT : le site fonctionne. Les ⚠ sont des améliorations, pas des blocages.</code><br>
+  et <strong>aucune ligne ne commence par ✗</strong>.</div>
+  <div class="warn">Si tu lis <code>can't open file 'tools/verifier-tout.py'</code> : tu n'es pas dans le bon dossier. Tape <code>cd </code> (avec un espace après), puis <strong>glisse le dossier <code>wonderdiina-v2</code> depuis le Finder dans la fenêtre du terminal</strong>, puis Entrée. Relance la commande.</div>
+
+  <h2 class="step"><span class="n">6</span>Voir le vrai site et faire un achat test</h2>
+  <p><strong>N'ouvre pas <code>index.html</code> par double-clic :</strong> le panier ne fonctionnerait pas (Safari bloque une fonction nécessaire). On utilise l'extension Live Server.</p>
+  <ol>
+    <li>Dans VS Code, clique l'icône <strong>Extensions</strong> dans la colonne de gauche (4 petits carrés, en bas à gauche)</li>
+    <li>Dans la barre de recherche, tape <strong>Live Server</strong></li>
+    <li>Sur la première proposition (« Live Server » de Ritwick Dey), clique <span class="click">Install</span></li>
+    <li>Attends 10 secondes</li>
+    <li>Dans la colonne de gauche, fais un <strong>clic droit</strong> sur <code>index.html</code></li>
+    <li>Clique <span class="click">Open with Live Server</span></li>
+  </ol>
+  <p>Safari s'ouvre sur ton site, avec une adresse commençant par <code>http://127.0.0.1:5500</code>. C'est normal : c'est ton site, en local.</p>
+  <h3>Le test à faire, comme une vraie cliente</h3>
+  <ol>
+    <li>Clique <strong>Boutique</strong> → <strong>Mugs &amp; tasses</strong></li>
+    <li>Sur un mug, clique <strong>Personnaliser</strong></li>
+    <li>Écris un prénom, puis <strong>Ajouter au panier</strong></li>
+    <li>Clique l'icône panier en haut à droite : tu vois le prénom et le total</li>
+    <li>Clique <strong>Finaliser la commande</strong>, remplis, puis <strong>Envoyer ma commande</strong></li>
+    <li>Une <strong>référence WD-…</strong> apparaît, et WhatsApp s'ouvre avec ton numéro</li>
+    <li>Clique <strong>EN</strong> en haut à droite : le site passe en anglais</li>
+  </ol>
+  <div class="check"><b>Vérification :</b> les 7 points fonctionnent. C'est LE test important : si ça marche ici, ça marchera en ligne.</div>
+
+  <h2 class="step"><span class="n">7</span>Mettre le site en ligne</h2>
+  <p>Dernière étape. On remplace l'ancien site par le nouveau, avec une sauvegarde.</p>
+
+  <h3>7.1 — Sauvegarder l'ancien (2 minutes) — <em>à ne pas sauter</em></h3>
+  <ol>
+    <li>Va sur <strong>github.com</strong> et connecte-toi</li>
+    <li>Ouvre ton dépôt <code>wonderdiina-website</code></li>
+    <li>Clique l'onglet <span class="click">Branches</span> (ou dans le menu déroulant « main » en haut à gauche)</li>
+    <li>Clique <span class="click">New branch</span>, tape <code>sauvegarde-avant-v2</code>, valide</li>
+  </ol>
+  <div class="check"><b>Vérification :</b> la branche <code>sauvegarde-avant-v2</code> apparaît dans la liste. C'est ton bouton « annuler ».</div>
+
+  <h3>7.2 — Envoyer les nouveaux fichiers (8 minutes)</h3>
+  <ol>
+    <li>Sur la page principale du dépôt, clique <span class="click">Add file</span> → <span class="click">Upload files</span></li>
+    <li>Dans le Finder, ouvre le dossier <code>wonderdiina-v2</code></li>
+    <li>Sélectionne <strong>tout son contenu</strong> : <span class="kbd">⌘</span> + <span class="kbd">A</span></li>
+    <li><strong>Glisse les fichiers dans la page GitHub</strong> (dans la zone « Drag files here »)</li>
+    <li>Attends que la liste des fichiers se charge (c'est long, il y a 130 fichiers)</li>
+    <li>En bas, dans la case du message, écris <code>Nouveau site</code></li>
+    <li>Clique <span class="click">Commit changes</span></li>
+  </ol>
+  <div class="tip">Si GitHub refuse certains fichiers ou si le glisser-déposer échoue : fais-le en 3 fois (une fois pour <code>assets</code>, une fois pour <code>en</code>, une fois pour le reste). Le résultat est identique.</div>
+
+  <h3>7.3 — Vider le cache (2 minutes)</h3>
+  <ol>
+    <li>Va sur <strong>dash.cloudflare.com</strong>, connecte-toi</li>
+    <li>Clique ton site <code>wonderdiina.com</code></li>
+    <li>Menu de gauche : <span class="click">Caching</span> → <span class="click">Configuration</span></li>
+    <li>Clique <span class="click">Purge Everything</span> → confirme</li>
+  </ol>
+
+  <h3>7.4 — Vérifier en ligne (3 minutes)</h3>
+  <ol>
+    <li>Dans Safari : <span class="kbd">⌘</span> + <span class="kbd">⇧</span> + <span class="kbd">N</span> (fenêtre privée)</li>
+    <li>Tape <strong>wonderdiina.com</strong></li>
+    <li>Tu dois voir le nouveau design, ton logo, et la page d'accueil avec la grande photo</li>
+  </ol>
+  <div class="check"><b>Vérification :</b> le nouveau site s'affiche, et le bouton WhatsApp ouvre une conversation avec ton numéro <strong>+212 6 00 49 91 20</strong>.</div>
+
+  <h2 class="step"><span class="n">↩</span>Si quelque chose ne va pas : revenir en arrière</h2>
+  <p>Rien n'est jamais perdu. Sur GitHub :</p>
+  <ol>
+    <li>Onglet <span class="click">Branches</span> → clique <code>sauvegarde-avant-v2</code></li>
+    <li>Clique <span class="click">Restore</span> (ou crée une Pull Request et merge)</li>
+    <li>Purge le cache Cloudflare</li>
+  </ol>
+  <p>L'ancien site revient en 2 minutes, exactement comme avant.</p>
+
+  <h2 class="step"><span class="n">?</span>Les 5 blocages et leur solution</h2>
+  <table>
+    <thead><tr><th>Ce que tu vois</th><th>Quoi faire</th></tr></thead>
+    <tbody>
+      <tr><td><code>command not found: python3</code></td><td>Réinstalle Python depuis python.org (fichier <code>.pkg</code>), redémarre le Mac.</td></tr>
+      <tr><td><code>can't open file …</code></td><td>Le terminal n'est pas dans le bon dossier : <code>cd </code> + glisse le dossier <code>wonderdiina-v2</code> dans le terminal + Entrée.</td></tr>
+      <tr><td>Le panier ne réagit pas / compteur à 0</td><td>La page a été ouverte par double-clic. Ouvre-la avec <strong>Live Server</strong> (étape 6).</td></tr>
+      <tr><td>Le site en ligne montre l'ancienne version</td><td>Cloudflare → Caching → <strong>Purge Everything</strong>, puis <span class="kbd">⌘</span>+<span class="kbd">⇧</span>+<span class="kbd">R</span> sur la page.</td></tr>
+      <tr><td>GitHub refuse l'upload (trop de fichiers)</td><td>Envoie en 3 fois : <code>assets</code>, puis <code>en</code>, puis le reste.</td></tr>
+    </tbody>
+  </table>
+
+  <h2 class="step"><span class="n">✓</span>Les 6 cases à cocher pour être sûre</h2>
+  <div class="win">
+    <p style="margin:0 0 8px">☐ <code>apercu.html</code> s'ouvre et montre le nouveau site avec mon logo</p>
+    <p style="margin:0 0 8px">☐ <code>python3 --version</code> répond dans le Terminal</p>
+    <p style="margin:0 0 8px">☐ <code>python3 tools/verifier-tout.py</code> n'affiche aucune ligne ✗</p>
+    <p style="margin:0 0 8px">☐ Sur Live Server, j'ai réussi à ajouter un mug personnalisé au panier</p>
+    <p style="margin:0 0 8px">☐ Une commande test a généré une référence WD-… et ouvert WhatsApp</p>
+    <p style="margin:0">☐ En navigation privée, wonderdiina.com affiche le nouveau site</p>
+  </div>
+
+  <div class="tip">
+    <strong>Tu n'as que 2 choses à taper au total</strong> dans ce guide :
+    <code>python3 --version</code> (pour vérifier Python) et <code>python3 tools/verifier-tout.py</code> (pour contrôler).
+    Tout le reste, ce sont des clics. La configuration (ton e-mail, ton numéro, ton logo) est <strong>déjà faite</strong>.
+  </div>
+
+  <footer>
+    Guide Mac débutant — Wonderdiina v2 · Si un écran ne correspond pas à ce qui est décrit,
+    arrête-toi et décris-moi ce que tu vois : on débloque ensemble.
+  </footer>
+</div>
+</body>
+</html>

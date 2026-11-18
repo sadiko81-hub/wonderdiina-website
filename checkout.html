@@ -1,38 +1,246 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Checkout | Wonderdiina</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Votre commande — Wonderdiina</title>
+  <meta name="description" content="Récapitulatif, coordonnées et mode de paiement — confirmation par WhatsApp avant expédition.">
+  <link rel="canonical" href="https://wonderdiina.comcheckout.html">
+  <link rel="alternate" hreflang="fr" href="https://wonderdiina.comcheckout.html">
+  <link rel="alternate" hreflang="en" href="https://wonderdiina.com/encheckout.html">
+  <link rel="alternate" hreflang="x-default" href="https://wonderdiina.comcheckout.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wonderdiina">
+  <meta property="og:locale" content="fr_MA">
+  <meta property="og:title" content="Votre commande — Wonderdiina">
+  <meta property="og:description" content="Récapitulatif, coordonnées et mode de paiement — confirmation par WhatsApp avant expédition.">
+  <meta property="og:url" content="https://wonderdiina.comcheckout.html">
+  <meta property="og:image" content="https://wonderdiina.com/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#fbf7f1">
+  <link rel="icon" href="favicon.png" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/cormorant-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Wonderdiina", "url": "https://wonderdiina.com/", "logo": "https://wonderdiina.com/assets/images/logo.webp", "email": "wonderdiina@gmail.com", "description": "Créations bohèmes faites main à Agadir : agendas, mugs, coffrets et cadeaux personnalisés. Livraison Maroc et international.", "address": {"@type": "PostalAddress", "addressLocality": "Agadir", "addressCountry": "MA"}, "sameAs": ["https://instagram.com/wonderdiina4", "https://facebook.com/wonderdiina4"]}</script>
 </head>
 <body>
-  <aside class="sidebar">
-    <img src="assets/images/logo.png" alt="logo" class="logo">
-    <nav class="main-nav">
-      <a href="index.html">Home</a>
-      <a href="shop.html">Shop</a>
+<a class="skip-link" href="#main">Aller au contenu</a>
+<div class="announce">Livraison offerte dès 500 MAD au Maroc · Fait main à Agadir</div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Wonderdiina">
+      <img class="brand-logo" src="assets/images/logo.webp" alt="" height="40" style="height:40px;width:auto" decoding="async">
+      <span class="brand-name">Wonderdiina</span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="shop.html">Boutique</a>
+      <a href="about.html">À propos</a>
+      <a href="contact.html">Contact</a>
     </nav>
-  </aside>
+    <div class="header-actions">
+      <a class="icon-btn" href="en/checkout.html" aria-label="EN" style="width:auto;padding:0 12px;border-radius:99px;font-size:13px;font-weight:600;text-decoration:none">EN</a>
+      <button class="icon-btn" id="open-cart" type="button" aria-label="Ouvrir le panier" style="position:relative">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4H6z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count" hidden>0</span>
+      </button>
+      <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav wrap" id="mobile-nav" data-open="false">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="shop.html">Boutique</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
 
-  <main class="main">
-    <section class="section checkout">
-      <h1 class="section-title" data-key="checkout-title">Checkout</h1>
+<div class="page-head">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Fil d’Ariane"><ol>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="shop.html">Boutique</a></li>
+      <li>Votre commande</li>
+    </ol></nav>
+    <h1>Votre commande</h1>
+    <p>Vous serez redirigé vers WhatsApp avec un récapitulatif complet à nous envoyer. Nous confirmons le montant, le délai et le mode de paiement avant toute expédition.</p>
+  </div>
+</div>
+<section class="section">
+  <div class="wrap" style="display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start">
 
-      <div class="checkout-box">
-        <ul id="checkout-list"></ul>
-        <p class="checkout-total">Total: <strong id="checkout-total">0.00</strong> <span id="checkout-currency">MAD</span></p>
+    <form class="form" id="order-form">
+      <fieldset>
+        <legend>Vos coordonnées</legend>
+        <div class="form-grid">
+          <div class="field"><label for="o-name">Nom</label><input type="text" id="o-name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="o-phone">Téléphone (WhatsApp)</label><input type="tel" id="o-phone" name="phone" required autocomplete="tel" placeholder="+212 …"></div>
+          <div class="field field--full"><label for="o-email">E-mail</label><input type="email" id="o-email" name="email" autocomplete="email"></div>
+          <div class="field"><label for="o-city">Ville</label><input type="text" id="o-city" name="city" required autocomplete="address-level2"></div>
+          <div class="field"><label for="o-address">Adresse</label><input type="text" id="o-address" name="address" required autocomplete="street-address"></div>
+        </div>
+      </fieldset>
 
-        <!-- PayPal.me redirect using your PayPal.me link
-             We build a link with amount & currency so buyer lands on PayPal with amount prefilled. -->
-        <a id="paypal-pay" class="btn paypal" target="_blank" rel="noopener">Pay with PayPal</a>
+      <fieldset>
+        <legend>Livraison</legend>
+        <div class="radio-list">
+          <label class="radio"><input type="radio" name="delivery" value="ma_std" checked>
+            <span><strong>Maroc — colis suivi — 35 MAD</strong><span>2 à 4 jours ouvrés</span></span></label>
+          <label class="radio"><input type="radio" name="delivery" value="cod">
+            <span><strong>Remise en main propre (Agadir)</strong><span>sur rendez-vous</span></span></label>
+          <label class="radio"><input type="radio" name="delivery" value="intl">
+            <span><strong>International</strong><span>5 à 10 jours ouvrés</span></span></label>
+        </div>
+      </fieldset>
 
-        <p class="note">Or copy this link to pay manually: <br><code>https://www.paypal.me/incaprint25</code></p>
+      <fieldset>
+        <legend>Mode de paiement</legend>
+        <div class="radio-list">
+          <label class="radio"><input type="radio" name="payment" value="wa" checked>
+            <span><strong>Confirmation WhatsApp</strong><span>Nous vous envoyons le récapitulatif et les instructions de paiement.</span></span></label>
+          <label class="radio"><input type="radio" name="payment" value="transfer">
+            <span><strong>Virement bancaire</strong><span>Coordonnées envoyées après confirmation de la commande.</span></span></label>
+          <label class="radio"><input type="radio" name="payment" value="paypal">
+            <span><strong>PayPal</strong><span>Lien de paiement envoyé par e-mail ou WhatsApp.</span></span></label>
+          <label class="radio"><input type="radio" name="payment" value="cod">
+            <span><strong>Espèces à la livraison</strong><span>Agadir et région uniquement, sur rendez-vous.</span></span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="o-notes">Remarques (optionnel)</label>
+        <textarea id="o-notes" name="notes" rows="3"></textarea>
       </div>
-    </section>
-  </main>
 
-  <script src="script.js"></script>
+      <button class="btn btn--primary btn--block" id="order-submit" type="submit">Envoyer ma commande</button>
+    </form>
+
+    <aside style="display:grid;gap:16px">
+      <div class="card" style="padding:20px">
+        <h2 style="font-size:1.15rem;font-family:var(--font-body);font-weight:600;margin-bottom:12px">Récapitulatif</h2>
+        <table class="table">
+          <thead><tr><th>Article</th><th class="num">Quantité</th><th class="num">Total</th></tr></thead>
+          <tbody id="order-lines"></tbody>
+          <tfoot>
+            <tr><td colspan="2">Sous-total</td><td class="num" id="order-subtotal">0,00 MAD</td></tr>
+            <tr><td colspan="2">Livraison</td><td class="num" id="order-shipping">35,00 MAD</td></tr>
+            <tr><td colspan="2"><strong>Total</strong></td><td class="num"><strong id="order-total">0,00 MAD</strong></td></tr>
+          </tfoot>
+        </table>
+        <p class="text-sm" style="margin-top:12px">Livraison offerte au Maroc dès 500 MAD.</p>
+      </div>
+      <p class="text-sm"><a href="returns.html">Livraison & retours</a> · <a href="terms.html">CGV</a></p>
+    </aside>
+  </div>
+
+  <div class="wrap" style="margin-top:32px">
+    <div class="card" id="order-recap" hidden style="padding:28px;max-width:640px">
+      <h2 style="font-size:1.3rem">Commande prête à être envoyée</h2>
+      <p>Votre référence : <strong id="recap-ref" tabindex="-1"></strong></p>
+      <p>Conservez cette référence. Nous vous répondons sur WhatsApp avec la confirmation et les instructions de paiement.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+        <a class="btn btn--primary" id="recap-wa" href="#" target="_blank" rel="noopener">Ouvrir WhatsApp</a>
+        <a class="btn btn--ghost" id="recap-mail" href="#">Envoyer par e-mail</a>
+        <button class="btn btn--ghost" id="recap-print" type="button">Imprimer le récapitulatif</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img class="brand-logo brand-logo--footer" src="assets/images/logo.webp" alt="" height="30" style="height:30px;width:auto" decoding="async"><span class="brand-name">Wonderdiina</span></a>
+        <p>Créations bohèmes faites main — Agadir, Maroc. Site artisanal — pièces uniques, légères variations bienvenues.</p>
+        <div class="socials" style="margin-top:16px">
+          <a href="https://instagram.com/wonderdiina4" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+          <a href="https://facebook.com/wonderdiina4" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5v4h3v7h4v-7h3l1-4h-4V7.5c0-.6.4-1 1-1H15V3z"/></svg></a>
+          <a href="https://wa.me/212600499120" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.3L2 22l4.8-1.5A11 11 0 1 0 20.5 3.5z"/><path d="M8.5 8.2c.3-.6.6-.7 1-.7h.6c.2 0 .5 0 .7.5l.8 1.9c.1.3 0 .5-.1.7l-.5.6c-.2.2-.2.4-.1.6.4.8 1.4 1.8 2.2 2.2.2.1.5.1.6-.1l.6-.6c.2-.2.4-.2.7-.1l1.9.8c.4.2.5.4.5.7v.6c0 .4-.1.7-.7 1a3 3 0 0 1-1.7.5c-1.9 0-3.8-1-5.2-2.4-1.4-1.4-2.4-3.3-2.4-5.2 0-.6.2-1.2.5-1.7z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col"><h3>Boutique</h3><ul><li><a href="agenda.html">Agendas & carnets</a></li><li><a href="mugs.html">Mugs & tasses</a></li><li><a href="tshirts.html">T-shirts & textile</a></li><li><a href="keychains.html">Porte-clés & accessoires</a></li><li><a href="gifts.html">Cadeaux & déco</a></li><li><a href="packages.html">Coffrets cadeaux</a></li></ul></div>
+      <div class="footer-col"><h3>Aide</h3><ul><li><a href="contact.html">Contact</a></li><li><a href="returns.html">Livraison & retours</a></li><li><a href="index.html#faq">Questions fréquentes</a></li></ul></div>
+      <div class="footer-col"><h3>Informations</h3><ul>
+        <li><a href="terms.html">CGV</a></li>
+        <li><a href="returns.html">Livraison & retours</a></li>
+        <li><a href="privacy.html">Confidentialité</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Wonderdiina. Tous droits réservés.</span>
+      <span>Agadir, Maroc · wonderdiina@gmail.com</span>
+    </div>
+  </div>
+</footer>
+<div class="drawer-backdrop" id="cart-backdrop" data-open="false"></div>
+<aside class="drawer" id="cart-drawer" data-open="false" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+  <div class="drawer-head">
+    <h2 id="cart-title">Votre panier</h2>
+    <button class="icon-btn" type="button" data-close-cart aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  </div>
+  <div class="drawer-body" id="cart-lines"></div>
+  <div class="drawer-foot">
+    <div class="row"><span>Total</span><span id="cart-total">0,00 MAD</span></div>
+    <div class="row"><span class="text-sm" id="cart-total-eur"></span></div>
+    <p class="note" id="cart-shipping"></p>
+    <a class="btn btn--primary btn--block" id="to-checkout" href="checkout.html" aria-disabled="true">Finaliser la commande</a>
+  </div>
+</aside>
+
+<div class="modal-backdrop" id="perso-backdrop" data-open="false">
+  <div class="modal" id="perso-modal" role="dialog" aria-modal="true" aria-labelledby="perso-name">
+    <div class="modal-head">
+      <img id="perso-img" src="" alt="" width="72" height="90">
+      <div>
+        <h2 id="perso-name"></h2>
+        <p class="price" id="perso-price" style="margin:4px 0 0"></p>
+      </div>
+      <button class="icon-btn" type="button" data-close-perso aria-label="Fermer" style="margin-left:auto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <form id="perso-form" novalidate>
+      <div class="modal-body">
+        <div class="field">
+          <label for="perso-text" id="perso-label">Texte à personnaliser</label>
+          <input type="text" id="perso-text" name="perso" maxlength="24" required aria-describedby="perso-hint perso-error">
+          <p class="hint" id="perso-hint"></p>
+          <p class="field-error" id="perso-error" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="perso-note">Précisions (couleur, modèle, photo…)</label>
+          <textarea id="perso-note" name="note" rows="2" placeholder="Ex. : mug blanc, prénom en écriture cursive, photo envoyée par WhatsApp"></textarea>
+        </div>
+        <div class="field">
+          <label for="perso-qty">Quantité</label>
+          <select id="perso-qty" name="qty"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+        </div>
+        <input type="hidden" id="perso-sku" name="sku">
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn--primary btn--block" type="submit">Ajouter au panier</button>
+        <p class="hint" style="margin:0;text-align:center">Livraison calculée à l’étape suivante.</p>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<a class="wa-float" href="https://wa.me/212600499120" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.3L2 22l4.8-1.5A11 11 0 1 0 20.5 3.5z"/><path d="M8.5 8.2c.3-.6.6-.7 1-.7h.6c.2 0 .5 0 .7.5l.8 1.9c.1.3 0 .5-.1.7l-.5.6c-.2.2-.2.4-.1.6.4.8 1.4 1.8 2.2 2.2.2.1.5.1.6-.1l.6-.6c.2-.2.4-.2.7-.1l1.9.8c.4.2.5.4.5.7v.6c0 .4-.1.7-.7 1a3 3 0 0 1-1.7.5c-1.9 0-3.8-1-5.2-2.4-1.4-1.4-2.4-3.3-2.4-5.2 0-.6.2-1.2.5-1.7z"/></svg><span>WhatsApp</span>
+</a>
+<script src="app.js" defer></script>
 </body>
 </html>

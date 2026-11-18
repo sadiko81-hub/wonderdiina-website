@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide des modifications — Site Wonderdiina v2</title>
+<style>
+  :root{--ink:#2a2521;--soft:#5b5249;--line:#e6dbcd;--cream:#fbf7f1;--sand:#f0e7da;--clay:#8a4d2b;--olive:#47543a;--bad:#9d3d34;--ok:#37624a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:900px;margin:0 auto;padding:0 22px 90px}
+  header{background:linear-gradient(150deg,#2a2521,#4a3f36 60%,#6b5747);color:#f7efe4;padding:46px 22px 40px}
+  header .in{max-width:900px;margin:0 auto}
+  header .k{text-transform:uppercase;letter-spacing:3px;font-size:11px;color:#d8c3a8;margin-bottom:12px}
+  h1{font-family:Georgia,serif;font-size:34px;margin:0 0 10px;color:#fff;line-height:1.2}
+  header p{color:#e2d5c4;margin:0;max-width:640px}
+  h2{font-family:Georgia,serif;font-size:25px;margin:52px 0 6px;padding-top:24px;border-top:1px solid var(--line)}
+  h2 .n{display:block;font-family:-apple-system,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay);margin-bottom:6px}
+  h3{font-family:Georgia,serif;font-size:19px;margin:28px 0 6px}
+  p{margin:10px 0}
+  code{background:var(--sand);padding:1px 6px;border-radius:4px;font:13.5px ui-monospace,Menlo,Consolas,monospace}
+  pre{background:#241f1c;color:#f0e7db;padding:15px 18px;border-radius:10px;overflow-x:auto;font:12.8px/1.55 ui-monospace,Menlo,Consolas,monospace}
+  pre code{background:none;padding:0;color:inherit}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:var(--sand);font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--soft)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:18px 0}
+  .card.todo{border-left:4px solid var(--clay)}
+  .card.warn{border-left:4px solid var(--bad);background:#fdf6f4}
+  .card.good{border-left:4px solid var(--ok);background:#f5faf6}
+  ul,ol{padding-left:22px}
+  li{margin:6px 0}
+  .step{display:flex;gap:14px;align-items:flex-start;margin:14px 0}
+  .step .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--olive);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+  .kbd{font:12px ui-monospace,monospace;background:#fff;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px}
+  .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:3px 9px;border-radius:99px}
+  .t-req{background:#f7e2df;color:var(--bad)}
+  .t-opt{background:var(--sand);color:var(--soft)}
+  footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
+  @media print{header{background:#fff;color:#000}header h1{color:#000}pre{background:#f4f4f4;color:#000;border:1px solid #ccc}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <div class="k">Wonderdiina — site v2</div>
+  <h1>Guide complet des modifications</h1>
+  <p>Tout ce qu'il faut changer avant de publier, dans l'ordre, avec le fichier exact et la ligne exacte. Aucune compétence en développement requise pour les étapes 1 à 4.</p>
+</div></header>
+
+<div class="wrap">
+
+  <div class="card good" style="margin-top:-28px;position:relative;z-index:2">
+    <strong>Téléchargement :</strong> l'archive <code>wonderdiina-v2.zip</code> contient ce guide, le site complet (33 pages FR + EN), les images optimisées, les polices, le catalogue et le script de génération.
+    Décompressez-la, puis suivez les étapes ci-dessous.
+  </div>
+
+  <h2><span class="n">Étape 0</span>Ce que contient l'archive</h2>
+  <table>
+    <thead><tr><th>Fichier / dossier</th><th>À quoi ça sert</th><th>Y toucher ?</th></tr></thead>
+    <tbody>
+      <tr><td><code>apercu.html</code></td><td>La page d'accueil en un seul fichier (pour voir le design sans serveur)</td><td><span class="tag t-opt">Non</span></td></tr>
+      <tr><td><code>index.html</code>, <code>shop.html</code>, <code>mugs.html</code>…</td><td>Les 16 pages françaises</td><td><span class="tag t-opt">Générées</span></td></tr>
+      <tr><td><code>en/</code></td><td>Les mêmes 16 pages en anglais</td><td><span class="tag t-opt">Générées</span></td></tr>
+      <tr><td><code>data/catalog.json</code></td><td><strong>Le catalogue</strong> : produits, prix, textes FR/EN</td><td><span class="tag t-req">OUI — ici</span></td></tr>
+      <tr><td><code>build.py</code></td><td>Génère les 33 pages + sitemap + logo. Contient les textes généraux (accueil, FAQ, pied de page)</td><td><span class="tag t-req">OUI — textes</span></td></tr>
+      <tr><td><code>src/style.css</code></td><td>Le design system (couleurs, typographie, espacements)</td><td><span class="tag t-opt">Si besoin</span></td></tr>
+      <tr><td><code>src/app.js</code></td><td>Panier, personnalisation, commande. Numéro WhatsApp, e-mail, frais de port</td><td><span class="tag t-req">OUI — réglages</span></td></tr>
+      <tr><td><code>assets/images/</code></td><td>Les photos optimisées (WebP)</td><td><span class="tag t-req">OUI — photos</span></td></tr>
+      <tr><td><code>assets/fonts/</code></td><td>La police Cormorant auto-hébergée</td><td><span class="tag t-opt">Non</span></td></tr>
+      <tr><td><code>_headers</code>, <code>robots.txt</code>, <code>sitemap.xml</code>, <code>logo.svg</code>, <code>favicon.svg</code>, <code>og-image.jpg</code></td><td>Fichiers techniques pour l'hébergement et le partage</td><td><span class="tag t-opt">og-image à changer</span></td></tr>
+      <tr><td><code>test/smoke.js</code></td><td>30 tests du panier et de la commande (facultatif)</td><td><span class="tag t-opt">Non</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="card warn">
+    <strong>Règle d'or :</strong> ne jamais modifier les fichiers <code>.html</code> à la main. Ils sont régénérés à chaque exécution de <code>python3 build.py</code> et vos changements seraient perdus. On modifie <code>data/catalog.json</code>, <code>build.py</code> ou <code>src/</code>, puis on régénère.
+  </div>
+
+  <h2><span class="n">Étape 1</span>Installer ce qu'il faut (5 minutes, une seule fois)</h2>
+  <ol>
+    <li><strong>Python 3</strong> — <a href="https://python.org/downloads">python.org/downloads</a>. Sur Windows, cochez « Add Python to PATH » pendant l'installation.</li>
+    <li><strong>Un éditeur de texte</strong> — <a href="https://code.visualstudio.com">VS Code</a> (gratuit) est le plus simple : il affiche les numéros de ligne et colore le JSON.</li>
+    <li><strong>Ouvrir un terminal dans le dossier du site</strong> : clic droit sur le dossier → « Ouvrir dans le Terminal » (Mac) ou <span class="kbd">Maj</span> + clic droit → « Ouvrir PowerShell ici » (Windows).</li>
+  </ol>
+  <p>Vérifiez que Python répond :</p>
+  <pre><code>python3 --version     # macOS / Linux
+python --version      # Windows</code></pre>
+
+  <h2><span class="n">Étape 2</span>Les 8 modifications obligatoires</h2>
+
+  <h3>2.1 — Votre adresse e-mail <span class="tag t-req">obligatoire</span></h3>
+  <p>Elle apparaît actuellement en <code>wonderdiina@gmail.com</code>. Remplacez-la partout :</p>
+  <ul>
+    <li><code>build.py</code>, tout en haut : <code>EMAIL = "wonderdiina@gmail.com"</code></li>
+    <li><code>src/app.js</code>, bloc <code>CONFIG</code> : <code>email: 'wonderdiina@gmail.com'</code></li>
+  </ul>
+
+  <h3>2.2 — Numéro WhatsApp <span class="tag t-opt">vérifier</span></h3>
+  <p>Actuellement <code>212600499120</code> (format international, sans + ni espaces). Deux endroits :</p>
+  <ul>
+    <li><code>build.py</code> : <code>WHATSAPP = "212600499120"</code></li>
+    <li><code>src/app.js</code> : <code>whatsapp: '212600499120'</code></li>
+  </ul>
+
+  <h3>2.3 — Frais de livraison <span class="tag t-req">obligatoire</span></h3>
+  <p>Valeurs de départ : 35 MAD au Maroc, offerts dès 500 MAD. À ajuster dans <code>src/app.js</code> :</p>
+  <pre><code>shipping: {
+  ma_std: { mad: 35,  label: 'Maroc — Colis suivi (2 à 4 jours)' },
+  cod:    { mad: 0,   label: 'Remise en main propre (Agadir)' },
+  intl:   { mad: 0,   label: 'International — devis au moment de la commande' }
+},
+freeShippingThreshold: 500</code></pre>
+  <p>Et les libellés affichés sur la page de commande, dans <code>build.py</code> (bloc <code>TEXTS → shipping_lines</code>).</p>
+
+  <h3>2.4 — Identifiant Formspree (formulaires) <span class="tag t-req">obligatoire</span></h3>
+  <p>Les formulaires de contact et de newsletter envoient vers <code>https://formspree.io/f/xaqllqll</code>. Si ce formulaire n'est plus actif : créez-en un gratuit sur <a href="https://formspree.io">formspree.io</a>, puis remplacez l'identifiant dans <code>build.py</code> (recherchez <code>xaqllqll</code> — 2 occurrences).</p>
+
+  <h3>2.5 — Le catalogue : prix, noms, descriptions <span class="tag t-req">obligatoire</span></h3>
+  <p>Tout est dans <code>data/catalog.json</code>. Un produit ressemble à ceci :</p>
+  <pre><code>{
+  "sku": "mug-custom",
+  "cat": "mugs",
+  "price": 90,
+  "img": "/assets/images/mugs/mug-custom.webp",
+  "perso": true,
+  "persoMax": 20,
+  "fr": { "name": "Mug personnalisé", "desc": "Mug 330 ml avec prénom…" },
+  "en": { "name": "Custom mug",       "desc": "330 ml mug with a name…" }
+}</code></pre>
+  <table>
+    <thead><tr><th>Champ</th><th>Signification</th></tr></thead>
+    <tbody>
+      <tr><td><code>sku</code></td><td>Identifiant unique, sans espaces ni accents. Ne pas changer sur un produit existant.</td></tr>
+      <tr><td><code>cat</code></td><td>Une des 6 catégories : <code>agenda</code>, <code>mugs</code>, <code>tshirts</code>, <code>keychains</code>, <code>gifts</code>, <code>packages</code></td></tr>
+      <tr><td><code>price</code></td><td>Prix en dirhams, <strong>nombre sans guillemets ni espace</strong> : <code>90</code>, pas <code>"90 MAD"</code></td></tr>
+      <tr><td><code>priceFrom</code></td><td>Ajoutez <code>"priceFrom": true</code> pour afficher « dès 50 MAD » (produit à fourchette)</td></tr>
+      <tr><td><code>perso</code></td><td><code>true</code> = le bouton ouvre la fenêtre de personnalisation ; <code>false</code> = ajout direct</td></tr>
+      <tr><td><code>persoMax</code></td><td>Nombre maximum de caractères autorisés</td></tr>
+      <tr><td><code>fr</code> / <code>en</code></td><td>Nom et description dans chaque langue</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Après toute modification, relancez :</strong></p>
+  <pre><code>python3 build.py
+python3 make-preview.py</code></pre>
+
+  <h3>2.6 — Vos photos produits <span class="tag t-req">recommandé</span></h3>
+  <ol>
+    <li>Préparez vos photos en <strong>4:5</strong> (portrait), 1400 px de large maximum, moins de 150 Ko chacune.</li>
+    <li>Nommez-les comme l'existant : <code>assets/images/mugs/mug-custom.webp</code> et sa version <code>-700.webp</code>.</li>
+    <li>Si vos photos sont en JPG, convertissez-les (ImageMagick installé) :</li>
+  </ol>
+  <pre><code># une version 1400 px et une version 700 px, qualité 82
+magick ma-photo.jpg -resize "1400x1400>" -strip -quality 82 assets/images/mugs/mug-custom.webp
+magick ma-photo.jpg -resize "700x700>"  -strip -quality 80 assets/images/mugs/mug-custom-700.webp</code></pre>
+  <p>Sans ImageMagick : utilisez <a href="https://squoosh.app">squoosh.app</a> (gratuit, en ligne, conversion WebP, réglage qualité 80).</p>
+
+  <h3>2.7 — Image de partage social <span class="tag t-req">recommandé</span></h3>
+  <p>Le fichier <code>og-image.jpg</code> (1200 × 630 px) est l'image qui s'affiche quand on partage le site sur WhatsApp, Instagram, Facebook. Remplacez-le par une photo de vos créations, même nom de fichier, moins de 200 Ko.</p>
+
+  <h3>2.8 — Mentions légales <span class="tag t-req">obligatoire au Maroc</span></h3>
+  <p>Dans <code>build.py</code>, cherchez <code>LEGAL = {</code>. Ajoutez vos informations dans les sections « terms » (CGV) : raison sociale, <strong>numéro ICE</strong>, RC, adresse complète, téléphone. C'est une obligation légale pour la vente en ligne au Maroc (loi 31-08 sur la protection du consommateur).</p>
+
+  <h2><span class="n">Étape 3</span>Vérifier le résultat</h2>
+  <ol>
+    <li>Double-cliquez sur <code>apercu.html</code> : le design doit s'afficher, sans internet.</li>
+    <li>Pour tester le vrai site (les liens entre pages) :</li>
+  </ol>
+  <pre><code>python3 -m http.server 8000
+# puis ouvrez http://localhost:8000/index.html</code></pre>
+  <p>Parcours à tester vous-même, sur téléphone si possible :</p>
+  <ul>
+    <li>Accueil → Boutique → une catégorie → « Personnaliser » → écrire un prénom → Ajouter au panier</li>
+    <li>Panier → quantités, suppression → « Finaliser la commande »</li>
+    <li>Remplir le formulaire → « Envoyer ma commande » → un récapitulatif doit apparaître avec une référence <code>WD-…</code></li>
+    <li>Formulaire de contact → vérifier que l'e-mail arrive bien</li>
+    <li>Passer en anglais via le bouton <span class="kbd">EN</span> : toutes les pages doivent être traduites</li>
+  </ul>
+  <p>Test automatique (optionnel, nécessite Node.js) :</p>
+  <pre><code>npm install jsdom
+node test/smoke.js      # doit afficher « Tous les tests passent. »</code></pre>
+
+  <h2><span class="n">Étape 4</span>Publier sur votre site</h2>
+  <p>Votre domaine passe par <strong>GitHub Pages</strong> (dépôt <code>wonderdiina-website</code>) derrière Cloudflare.</p>
+  <div class="step"><div class="num">1</div><div><strong>Sauvegarder l'ancienne version.</strong> Sur GitHub : onglet <em>Branches</em> → <em>New branch</em> → nommer <code>sauvegarde-avant-v2</code>. Vous pourrez revenir dessus à tout moment.</div></div>
+  <div class="step"><div class="num">2</div><div><strong>Envoyer les nouveaux fichiers</strong> dans la branche principale (<code>main</code>). Le plus simple sans terminal : sur la page du dépôt, bouton <em>Add file → Upload files</em>, glissez tout le contenu du dossier (sauf <code>node_modules</code>), puis <em>Commit changes</em>. Les fichiers existants sont remplacés, les nouveaux ajoutés.</div></div>
+  <div class="step"><div class="num">3</div><div><strong>Supprimer les anciens fichiers inutiles</strong> : <code>assets/video/hero-video.mp4</code> (12,7 Mo), <code>assets/music/</code>, l'ancien <code>assets/images/logo.png</code>, <code>script.js</code>, l'ancien <code>style.css</code>. Ils sont dans votre branche de sauvegarde de toute façon.</div></div>
+  <div class="step"><div class="num">4</div><div><strong>Attendre 1 à 2 minutes</strong> (GitHub reconstruit le site), puis vider le cache Cloudflare : <em>Caching → Configuration → Purge Everything</em>.</div></div>
+  <div class="step"><div class="num">5</div><div><strong>Vérifier en ligne</strong> : ouvrez <code>wonderdiina.com</code> en navigation privée, puis testez un achat complet.</div></div>
+
+  <h3>En-têtes de sécurité (10 minutes, une seule fois)</h3>
+  <p>GitHub Pages ne permet pas de les définir : on les ajoute dans Cloudflare.</p>
+  <blockquote style="border-left:3px solid var(--clay);padding-left:16px;color:var(--soft)">
+    Cloudflare → <em>Rules → Transform Rules → Modify Response Header → Create rule</em> →
+    « Set static » → ajoutez une ligne par en-tête (les valeurs sont dans le fichier <code>_headers</code>) :
+    <code>Strict-Transport-Security</code>, <code>X-Content-Type-Options</code>, <code>X-Frame-Options</code>,
+    <code>Referrer-Policy</code>, <code>Permissions-Policy</code>.
+  </blockquote>
+  <p>Si vous migrez un jour vers Netlify ou Cloudflare Pages, le fichier <code>_headers</code> est déjà prêt : il suffit de le déposer à la racine.</p>
+
+  <h3>Redirections à créer</h3>
+  <table>
+    <thead><tr><th>Ancienne adresse</th><th>Nouvelle</th></tr></thead>
+    <tbody>
+      <tr><td><code>/products/bff-pack.html</code></td><td><code>/packages.html</code></td></tr>
+    </tbody>
+  </table>
+  <p>Cloudflare → <em>Rules → Redirect Rules</em>. Cela évite un 404 pour les liens déjà partagés.</p>
+
+  <h2><span class="n">Étape 5</span>Après la mise en ligne</h2>
+  <ul>
+    <li><strong>Search Console</strong> (<a href="https://search.google.com/search-console">search.google.com/search-console</a>) : ajoutez le domaine, validez, soumettez <code>sitemap.xml</code>.</li>
+    <li><strong>Mesure d'audience</strong> : Plausible (~9 €/mois, sans cookies) ou Google Analytics 4 (gratuit). À ajouter juste avant <code>&lt;/head&gt;</code>, dans <code>build.py</code>, fonction <code>head()</code>.</li>
+    <li><strong>2FA</strong> sur GitHub, Cloudflare, PayPal, Instagram.</li>
+    <li><strong>DNSSEC + SPF/DKIM/DMARC</strong> sur le domaine : sans cela, quelqu'un peut envoyer des e-mails en votre nom.</li>
+  </ul>
+
+  <h2><span class="n">Rappel important</span>Le paiement</h2>
+  <div class="card">
+    <p>Le site ne prélève <strong>aucun paiement</strong>. Il génère une commande complète (articles, personnalisations, adresse, mode de paiement) avec une référence <code>WD-…</code>, que le client vous envoie sur WhatsApp ou par e-mail. Vous confirmez le montant puis vous encaissez (virement, PayPal, espèces à la livraison).</p>
+    <p>C'est volontaire : l'ancien lien <code>paypal.me</code> permettait au client de modifier le montant et ne laissait aucune trace de commande.</p>
+    <p><strong>Pour automatiser l'encaissement ensuite :</strong> Stripe Payment Links (gratuit, 15 minutes, paiement par carte) puis Shopify (~30 €/mois) quand le volume le justifiera.</p>
+  </div>
+
+  <h2><span class="n">Aide-mémoire</span>Les commandes utiles</h2>
+  <pre><code># régénérer tout le site après une modification
+python3 build.py
+python3 make-preview.py
+
+# prévisualiser localement
+python3 -m http.server 8000     → http://localhost:8000/index.html
+
+# tester le panier et la commande (facultatif)
+node test/smoke.js</code></pre>
+
+  <h3>Où modifier quoi — résumé</h3>
+  <table>
+    <thead><tr><th>Je veux changer…</th><th>Fichier</th></tr></thead>
+    <tbody>
+      <tr><td>Un prix, un nom de produit, une description</td><td><code>data/catalog.json</code></td></tr>
+      <tr><td>Les textes d'accueil, la FAQ, le pied de page</td><td><code>build.py</code> → <code>TEXTS</code></td></tr>
+      <tr><td>Les CGV, la confidentialité, les retours</td><td><code>build.py</code> → <code>LEGAL</code></td></tr>
+      <tr><td>Une couleur, une taille de texte, un espacement</td><td><code>src/style.css</code> → bloc <code>:root</code></td></tr>
+      <tr><td>Les frais de port, l'e-mail, WhatsApp</td><td><code>src/app.js</code> → <code>CONFIG</code></td></tr>
+      <tr><td>Une photo</td><td><code>assets/images/…</code> (même nom de fichier)</td></tr>
+      <tr><td>L'image de partage</td><td><code>og-image.jpg</code></td></tr>
+    </tbody>
+  </table>
+
+  <footer>
+    Guide Wonderdiina v2 — à conserver à côté de l'archive. Le fichier <code>README.md</code> contient les mêmes informations en version technique, plus le détail du déploiement.
+  </footer>
+</div>
+</body>
+</html>
