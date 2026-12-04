@@ -53,7 +53,9 @@ except Exception as e:
     bad.append(f"catalogue illisible ({e})")
 
 # 3 — pages générées
-IGNORE = {"apercu.html", "GUIDE-MODIFICATIONS.html"}
+IGNORE = {"apercu.html", "GUIDE-MODIFICATIONS.html", "GUIDE-MAC-DEBUTANT.html",
+          "INSTALLATION-SIMPLE.html", "CLOUDFLARE-PAS-A-PAS.html", "LIRE-MOI-D-ABORD.html",
+          "AJOUTER-UN-PRODUIT.html"}
 pages_fr = sorted(f for f in os.listdir(ROOT) if f.endswith(".html") and f not in IGNORE)
 pages_en = sorted(os.listdir(os.path.join(ROOT, "en"))) if os.path.isdir(os.path.join(ROOT, "en")) else []
 if len(pages_fr) >= 16 and len(pages_en) >= 16:
@@ -146,12 +148,16 @@ else:
     warn.append("mentions légales : ajouter le numéro ICE, le RC et l'adresse complète (obligatoire au Maroc)")
 
 # 10 — fichiers techniques
-tech = [f for f in ("robots.txt", "sitemap.xml", "_headers", "og-image.jpg") if os.path.exists(os.path.join(ROOT, f))]
-if len(tech) == 4:
-    ok.append("robots.txt, sitemap.xml, _headers et og-image.jpg présents")
+TECH = ("robots.txt", "sitemap.xml", "_headers", "og-image.jpg", "CNAME")
+tech = [f for f in TECH if os.path.exists(os.path.join(ROOT, f))]
+if len(tech) == len(TECH):
+    cname = open(os.path.join(ROOT, "CNAME"), encoding="utf-8").read().strip()
+    ok.append("robots.txt, sitemap.xml, _headers, og-image.jpg et CNAME (" + cname + ") présents")
 else:
-    manque = [f for f in ("robots.txt", "sitemap.xml", "_headers", "og-image.jpg") if f not in tech]
+    manque = [f for f in TECH if f not in tech]
     bad.append("fichiers techniques manquants : " + ", ".join(manque))
+    if "CNAME" in manque:
+        bad.append("CNAME absent : wonderdiina.com renverra une erreur 404")
 
 # ------------------------------------------------------------------ affichage
 print("\n" + "=" * 62)

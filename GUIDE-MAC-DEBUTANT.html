@@ -78,6 +78,38 @@
   <div class="check"><b>Vérification :</b> tu vois ton logo en haut à gauche, la grande photo, les produits, la FAQ. <strong>Si oui, tout le reste n'est que du bonus.</strong></div>
   <div class="tip">Garde cette page ouverte : c'est ta référence. Dès que tu doutes, reviens ici.</div>
 
+
+  <h2 class="step"><span class="n">⚠</span>Deux dossiers à ne JAMAIS mélanger</h2>
+  <p>Tu as déjà ton <strong>ancien site</strong> ouvert dans VS Code. Le nouveau site est un
+  <strong>dossier différent</strong>. Il ne faut pas les mettre ensemble, sinon les anciens fichiers
+  (<code>script.js</code>, l'ancien <code>style.css</code>, l'ancienne vidéo de 12 Mo) reviennent
+  et cassent la nouvelle version.</p>
+
+  <div class="win">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <div class="line"><b>ANCIEN dossier</b> (ne pas toucher) → contient : <b>script.js</b>, <b>lang.json</b>, assets/video/…</div>
+    <div class="line"><b>NOUVEAU dossier</b> (celui où tu travailles) → <code>wonderdiina-v2</code> : <b>build.py</b>, <b>data/</b>, <b>src/</b>, <b>en/</b>, settings.json</div>
+  </div>
+
+  <h3>La bonne façon : ouvrir une deuxième fenêtre</h3>
+  <ol>
+    <li>Dans VS Code, menu <span class="click">File</span> → <span class="click">New Window</span><br>
+        (une deuxième fenêtre VS Code s'ouvre, vide)</li>
+    <li>Dans cette nouvelle fenêtre : <span class="click">File</span> → <span class="click">Open Folder…</span></li>
+    <li>Va dans <strong>Téléchargements → wonderdiina-livraison → wonderdiina-v2</strong> → <span class="click">Open</span></li>
+  </ol>
+  <p>Tu as maintenant <strong>deux fenêtres VS Code</strong> : l'ancienne (ton ancien site, tu n'y touches plus)
+  et la nouvelle (le site à publier). Tu peux fermer l'ancienne fenêtre : rien ne sera perdu.</p>
+
+  <div class="check"><b>Vérification :</b> dans la colonne de gauche de la nouvelle fenêtre, tu vois
+  <code>build.py</code>, <code>data</code>, <code>src</code>, <code>en</code>, <code>assets</code>,
+  <code>index.html</code>, <code>settings.json</code>.<br>
+  Tu ne dois <strong>pas</strong> voir <code>script.js</code> ni <code>lang.json</code> : ce sont les fichiers de l'ancien site.</div>
+
+  <div class="warn"><strong>Ne copie jamais les nouveaux fichiers dans le dossier de l'ancien site.</strong>
+  Si tu veux être tranquille, renomme l'ancien dossier sur ton Mac en
+  <code>ancien-site-ne-pas-toucher</code> : tu ne pourras plus te tromper.</div>
+
   <h2 class="step"><span class="n">3</span>Vérifier que Python est bien installé</h2>
   <p>Tu as déjà installé Python et redémarré le Mac : parfait. Maintenant on vérifie qu'il est bien là.</p>
   <p><strong>Ouvre le Terminal de ton Mac :</strong></p>
@@ -90,6 +122,11 @@
   <pre><code>python3 --version</code></pre>
   <div class="check"><b>Vérification :</b> une ligne du type <code>Python 3.12.4</code> s'affiche. <br>
   Si tu vois <code>Python 3.9.x</code>, c'est bon aussi.</div>
+  <div class="tip"><strong>À quoi sert Python au quotidien ?</strong> À rien que tu doives lancer à la main.
+  Python n'est pas une application qu'on ouvre comme Word : c'est un outil qui exécute des commandes.
+  Une fois installé, tu n'as plus jamais à t'en occuper — c'est le terminal qui l'appelle quand tu tapes
+  <code>python3 …</code>. Tu peux ignorer l'icône « Python » ou « IDLE » dans Applications.</div>
+
   <div class="warn">Si tu vois <code>command not found: python3</code> : Python ne s'est pas installé au bon endroit. Retourne sur <strong>python.org/downloads</strong>, reprends le fichier <code>.pkg</code> pour Mac, installe, redémarre, puis reviens ici.</div>
 
   <h2 class="step"><span class="n">4</span>Ouvrir le terminal <em>dans VS Code</em> (la question que tu posais)</h2>
@@ -141,6 +178,40 @@
   et <strong>aucune ligne ne commence par ✗</strong>.</div>
   <div class="warn">Si tu lis <code>can't open file 'tools/verifier-tout.py'</code> : tu n'es pas dans le bon dossier. Tape <code>cd </code> (avec un espace après), puis <strong>glisse le dossier <code>wonderdiina-v2</code> depuis le Finder dans la fenêtre du terminal</strong>, puis Entrée. Relance la commande.</div>
 
+
+  <h2 class="step"><span class="n">✎</span>Les messages bizarres du terminal (et pourquoi ce n'est pas grave)</h2>
+  <p>Dans un terminal, un message d'erreur ne veut pas dire « j'ai cassé quelque chose ».
+  Le Mac dit simplement « je n'ai pas compris cette ligne ». Voici les trois que tu as vus :</p>
+
+  <h3>1. <code>zsh: command not found: wonderdiina-v2</code></h3>
+  <p><strong>Ce qui s'est passé :</strong> tu as copié la ligne <code>wonderdiina-v2 %</code> en même
+  temps que la commande. Le Mac a lu « wonderdiina-v2 » comme une commande et ne l'a pas reconnue.</p>
+  <p><strong>Ce que ça veut dire :</strong> le <code>wonderdiina-v2 %</code> que tu vois dans le terminal
+  n'est pas à taper : c'est VS Code qui t'indique <em>dans quel dossier tu es</em>.
+  <strong>Copie seulement ce qui vient après le <code>%</code>.</strong></p>
+  <div class="win">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <div class="line">admin@MacBook-Air-de-Cash <b>wonderdiina-v2 %</b> python3 tools/verifier-tout.py</div>
+    <div class="line" style="color:#8a4d2b">└── déjà affiché par le Mac, ne pas le taper ──┘ <b>└── ceci est la commande ──┘</b></div>
+  </div>
+
+  <h3>2. Deux commandes collées d'un coup</h3>
+  <p>Tu as collé en une fois le bloc contenant <code>python3 --version</code> <em>et</em>
+  <code>python3 tools/verifier-tout.py</code>. Le terminal a exécuté les deux à la suite.
+  C'est pour ça que « Python 3.15.2 » puis le rapport se sont affichés ensemble.</p>
+  <p><strong>Ce que ça veut dire :</strong> aucune erreur. Simplement, à l'avenir, colle
+  <strong>une ligne à la fois</strong> et appuie sur <span class="kbd">Entrée</span>.</p>
+
+  <h3>3. Les commentaires <code># …</code></h3>
+  <p>Dans mes messages, ce qui commence par <code>#</code> est une <strong>explication pour toi</strong>,
+  pas une partie de la commande. Le Mac ignore tout ce qui suit un <code>#</code> — donc c'était sans danger.</p>
+
+  <div class="check"><b>Vérification :</b> si tu n'as pas vu de ligne rouge <code>Traceback</code> ni
+  <code>SyntaxError</code>, tout va bien. Ton rapport est même parfait : <strong>aucune ligne ✗</strong>.</div>
+
+  <div class="tip"><strong>La règle à retenir :</strong> une commande = une ligne = une touche Entrée.
+  Si un message te surprend, copie-le-moi : je te dis en 10 secondes si c'est grave.</div>
+
   <h2 class="step"><span class="n">6</span>Voir le vrai site et faire un achat test</h2>
   <p><strong>N'ouvre pas <code>index.html</code> par double-clic :</strong> le panier ne fonctionnerait pas (Safari bloque une fonction nécessaire). On utilise l'extension Live Server.</p>
   <ol>
@@ -164,7 +235,402 @@
   </ol>
   <div class="check"><b>Vérification :</b> les 7 points fonctionnent. C'est LE test important : si ça marche ici, ça marchera en ligne.</div>
 
-  <h2 class="step"><span class="n">7</span>Mettre le site en ligne</h2>
+<!-- MENTIONS-LEGALES-EN-ATTENTE -->
+<div style="background:#fff;border:2px solid #8a4d2b;border-radius:16px;padding:24px 26px;margin:30px 0">
+  <h2 style="font-family:Georgia,serif;font-size:22px;margin:0 0 8px;padding:0;border:0">Mentions légales : que faire en attendant l'ICE et le RC ?</h2>
+  <p style="margin:0 0 12px"><strong>Tu n'as pas encore ton ICE ni ton RC : ne bloque rien, ne cache pas le site.</strong>
+  Un site sans ICE n'empêche ni les visites ni les ventes. Ce qui est interdit, c'est de <em>prétendre</em> avoir un numéro
+  que tu n'as pas — donc on ne met rien d'inventé.</p>
+
+  <h3 style="font-family:Georgia,serif;font-size:17px;margin:18px 0 6px">Ce qu'il faut mettre maintenant (3 lignes)</h3>
+  <table style="margin:0 0 14px">
+    <tbody>
+      <tr><td style="width:34%"><strong>Nom commercial</strong></td><td>Wonderdiina</td></tr>
+      <tr><td><strong>Ville</strong></td><td>Agadir, Maroc</td></tr>
+      <tr><td><strong>Contact</strong></td><td><code>wonderdiina@gmail.com</code> · +212 6 00 49 91 20</td></tr>
+    </tbody>
+  </table>
+  <p style="margin:0 0 12px">C'est honnête, suffisant pour un site qui démarre, et ça n'invente aucun numéro.</p>
+
+  <h3 style="font-family:Georgia,serif;font-size:17px;margin:18px 0 6px">Ce qu'il faudra ajouter dès que les papiers arrivent</h3>
+  <ul style="margin:0 0 12px">
+    <li><strong>ICE</strong> — identifiant commun de l'entreprise (15 chiffres, sur l'attestation)</li>
+    <li><strong>RC</strong> — numéro du registre de commerce + ville du tribunal</li>
+    <li><strong>Adresse complète</strong> de l'activité</li>
+  </ul>
+  <p style="margin:0 0 12px"><strong>Comment on fera :</strong> tu m'envoies les 3 informations, je les intègre dans
+  <code>build.py</code> (elles survivront à toutes les reconstructions), je reconstruis les 32 pages, je lance
+  <code>verifier-tout.py</code> et je te donne les 2 fichiers à remplacer sur GitHub. 10 minutes, une seule fois.</p>
+
+  <div class="check"><b>Entre-temps :</b> la ligne ⚠ de <code>verifier-tout.py</code> reste affichée. C'est normal —
+  c'est un rappel, pas une erreur. Le verdict reste « le site fonctionne ».</div>
+
+  <div class="tip"><strong>Astuce pour ne pas oublier :</strong> dans ton téléphone, crée un rappel
+  « Envoyer ICE + RC à Meriem pour le site » pour le jour où tu récupères les papiers.
+  Rien d'autre à faire d'ici là.</div>
+</div>
+<!-- /MENTIONS-LEGALES-EN-ATTENTE -->
+
+<!-- CNAME-404 -->
+<div style="background:#fdf6f4;border:2px solid #9d3d34;border-radius:16px;padding:24px 26px;margin:30px 0">
+  <h2 style="font-family:Georgia,serif;font-size:23px;margin:0 0 6px;padding:0;border:0">Le site renvoie une erreur 404 après l'envoi ? Le fichier CNAME</h2>
+  <p style="margin:0 0 12px;color:#5b5249;font-size:15px">Symptôme : <code>wonderdiina.com</code> affiche « Site not found · GitHub Pages », alors que
+  <code>sadiko81-hub.github.io/wonderdiina-website</code> fonctionne très bien.</p>
+  <p style="margin:0 0 12px"><strong>Cause :</strong> le fichier <code>CNAME</code> a disparu du dépôt. C'est lui, et lui seul, qui relie
+  ton nom de domaine à GitHub Pages. Il contient une seule ligne :</p>
+  <div style="background:#fff;border:1px solid #e0d5c5;border-radius:10px;padding:14px 18px;font-family:ui-monospace,monospace;font-size:15px;margin:0 0 14px">
+    wonderdiina.com
+  </div>
+  <p style="margin:0 0 12px"><strong>Pourquoi il a disparu :</strong> en copiant les fichiers avec le Finder, les fichiers cachés du dépôt
+  et le <code>CNAME</code> n'ont pas été envoyés. C'est sans gravité et ça se répare en 1 minute.</p>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:18px 0 6px">La réparation (le plus simple, 4 clics)</h3>
+  <ol>
+    <li>Ouvre ton dépôt : <code>github.com/sadiko81-hub/wonderdiina-website</code></li>
+    <li>Clique <span class="click">Add file</span> → <span class="click">Create new file</span></li>
+    <li>Dans le champ du nom (en haut), tape exactement : <code>CNAME</code> (tout en majuscules)</li>
+    <li>Dans la grande zone de texte, tape une seule ligne : <code>wonderdiina.com</code></li>
+    <li>Descends, clique <span class="click">Commit changes</span></li>
+  </ol>
+  <div class="check"><b>Vérification :</b> dans <span class="click">Settings</span> → <span class="click">Pages</span>, le bandeau doit afficher
+  <em>« Your site is live at https://wonderdiina.com »</em>. Attends 2 minutes, puis ouvre le site en navigation privée.</div>
+  <div class="tip"><strong>Ne recrée plus jamais ce fichier à la main :</strong> <code>build.py</code> le génère maintenant automatiquement,
+  et <code>verifier-tout.py</code> signale son absence avec un ✗.</div>
+</div>
+<!-- /CNAME-404 -->
+
+<!-- APRES-MISE-EN-LIGNE -->
+<div style="background:#f5faf6;border:2px solid #37624a;border-radius:16px;padding:24px 26px;margin:30px 0">
+  <h2 style="font-family:Georgia,serif;font-size:23px;margin:0 0 8px;padding:0;border:0">Le site est en ligne — les finitions</h2>
+  <p style="margin:0 0 14px;color:#5b5249;font-size:15px">À faire dans l'ordre, une ligne à la fois. Chaque point se fait en quelques minutes et n'en casse aucun autre.</p>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:20px 0 6px">1 · Sécurité gratuite dans Cloudflare (10 minutes) — le plus important</h3>
+  <p style="margin:0 0 8px">Ces trois réglages protègent tes visiteuses et ton site. Tous se font dans <strong>Cloudflare</strong>, site <code>wonderdiina.com</code> :</p>
+  <table style="margin:0 0 12px">
+    <thead><tr><th>Réglage</th><th>Où</th><th>Quoi</th></tr></thead>
+    <tbody>
+      <tr><td><strong>SSL/TLS</strong></td><td><span class="click">SSL/TLS</span> → <span class="click">Overview</span></td><td>mode <strong>Full (strict)</strong> — jamais « Flexible », qui laisse le site en HTTP non chiffré</td></tr>
+      <tr><td><strong>Always Use HTTPS</strong></td><td><span class="click">SSL/TLS</span> → <span class="click">Edge Certificates</span></td><td>activer le bouton (les visiteuses ne peuvent plus arriver en http://)</td></tr>
+      <tr><td><strong>HSTS</strong></td><td><span class="click">SSL/TLS</span> → <span class="click">Edge Certificates</span></td><td>activer <em>Enable HSTS</em>, 6 mois, <strong>sans</strong> « include subdomains » au début</td></tr>
+      <tr><td><strong>Brotli</strong></td><td><span class="click">Speed</span> → <span class="click">Optimization</span></td><td>activer (pages 20 % plus légères)</td></tr>
+      <tr><td><strong>Bot Fight Mode</strong></td><td><span class="click">Security</span> → <span class="click">Bots</span></td><td>activer (bloque les robots spammeurs, gratuit)</td></tr>
+    </tbody>
+  </table>
+  <div class="check"><b>Vérification :</b> tape <code>http://wonderdiina.com</code> (sans le s) dans Safari : tu dois être redirigée automatiquement vers <code>https://</code> avec le cadenas.</div>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:20px 0 6px">2 · Mentions légales (obligatoire au Maroc)</h3>
+  <p style="margin:0 0 8px">C'est la seule ⚠ qui reste dans <code>verifier-tout.py</code>. Il faut ajouter dans <code>terms.html</code> :</p>
+  <ul style="margin:0 0 10px">
+    <li>le <strong>numéro ICE</strong> (sur ton attestation d'immatriculation)</li>
+    <li>le <strong>numéro RC</strong> (registre de commerce)</li>
+    <li>l'<strong>adresse complète</strong> de l'activité</li>
+  </ul>
+  <p style="margin:0 0 10px"><strong>Comment :</strong> le plus simple est de me donner ces 3 informations — je les intègre dans
+  <code>build.py</code> (elles survivront à toutes les reconstructions) et je te renvoie les 2 fichiers à remplacer sur GitHub.
+  En attendant, ces mentions ne bloquent ni les ventes ni le référencement.</p>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:20px 0 6px">3 · Mesurer les visites (5 minutes)</h3>
+  <p style="margin:0 0 8px">Sans mesure, tu ne sais pas ce qui marche. Deux options :</p>
+  <table style="margin:0 0 12px">
+    <thead><tr><th>Outil</th><th>Pourquoi</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Cloudflare Web Analytics</strong></td><td>gratuit, sans cookie, sans bandeau de consentement. Le plus simple.</td></tr>
+      <tr><td><strong>Google Search Console</strong></td><td>indispensable : c'est là que tu vois les mots-clés qui t'amènent des visiteuses.</td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:20px 0 6px">4 · Paiement réel (le vrai sujet)</h3>
+  <p style="margin:0 0 8px">Aujourd'hui la commande part sur WhatsApp : très bien pour démarrer, mais ça demande une réponse manuelle à chaque fois.
+  Quand tu voudras encaisser automatiquement :</p>
+  <ol style="margin:0 0 10px">
+    <li><strong>Stripe Payment Links</strong> — aucun code, un lien de paiement par produit, carte bancaire acceptée</li>
+    <li>puis, si le volume grossit, <strong>Shopify</strong> (abonnement mensuel, tout est géré)</li>
+  </ol>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:20px 0 6px">5 · Nettoyage du dépôt (facultatif)</h3>
+  <p style="margin:0 0 8px">À la racine du dépôt GitHub, des fichiers qui n'ont rien à y faire : <code>GUIDE-MAC-DEBUTANT.html</code>,
+  <code>INSTALLATION-SIMPLE.html</code>, <code>GUIDE-MODIFICATIONS.html</code>, <code>apercu.html</code>,
+  <code>VSCODE-DEMARRAGE.md</code>, <code>PLAN-DE-TRAVAIL.md</code>, <code>.DS_Store</code>.
+  Ils sont visibles publiquement mais ne cassent rien. À supprimer quand tu veux, un par un, depuis GitHub.</p>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:20px 0 6px">6 · Les 10 produits à ajouter</h3>
+  <p style="margin:0 0 0">Le catalogue contient 26 produits. Un site qui vend bien en montre <strong>40 à 60</strong>.
+  Chaque nouveau produit = une entrée dans <code>data/catalog.json</code>, puis <code>python3 build.py</code>. Je peux te préparer les fiches si tu m'envoies les photos.</p>
+</div>
+<!-- /APRES-MISE-EN-LIGNE -->
+
+<!-- CHECKLIST-PUBLICATION -->
+<div style="background:#fff;border:2px solid #47543a;border-radius:16px;padding:24px 26px;margin:30px 0 10px">
+  <h2 style="font-family:Georgia,serif;font-size:24px;margin:0 0 4px;padding:0;border:0">Checklist de publication</h2>
+  <p style="margin:0 0 18px;color:#5b5249;font-size:15px">Imprime cette page (<span style="font-family:ui-monospace,monospace;background:#f0e7da;padding:1px 6px;border-radius:4px">⌘</span> + <span style="font-family:ui-monospace,monospace;background:#f0e7da;padding:1px 6px;border-radius:4px">P</span>) et coche au fur et à mesure. Si une case ne se coche pas, arrête-toi et relis la ligne.</p>
+
+  <h3 style="font-family:Georgia,serif;font-size:17px;margin:18px 0 6px">A · Avant de toucher à GitHub</h3>
+  <table style="margin:0 0 14px">
+    <tbody>
+      <tr><td style="width:26px">☐</td><td><code>apercu.html</code> s'ouvre et montre le nouveau site avec mon logo</td></tr>
+      <tr><td>☐</td><td>Sur Live Server, j'ai ajouté un mug personnalisé au panier <strong>(fait ✓ 18/11)</strong></td></tr>
+      <tr><td>☐</td><td>Une commande test a généré une référence <code>WD-…</code> et ouvert WhatsApp <strong>(fait ✓)</strong></td></tr>
+      <tr><td>☐</td><td><code>python3 tools/verifier-tout.py</code> n'affiche aucune ligne ✗ <strong>(fait ✓ 12 ✓)</strong></td></tr>
+      <tr><td>☐</td><td>La page « Contact » affiche bien <code>wonderdiina@gmail.com</code></td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="font-family:Georgia,serif;font-size:17px;margin:18px 0 6px">B · Sauvegarder l'ancien site (5 minutes)</h3>
+  <table style="margin:0 0 14px">
+    <tbody>
+      <tr><td style="width:26px">☐</td><td>Je suis connectée sur <strong>github.com</strong> et j'ai ouvert mon dépôt <code>wonderdiina-website</code></td></tr>
+      <tr><td>☐</td><td>J'ai créé la branche <code>sauvegarde-avant-v2</code></td></tr>
+      <tr><td>☐</td><td>Je vois cette branche dans la liste des branches</td></tr>
+    </tbody>
+  </table>
+  <div style="background:#fdf6f4;border-left:4px solid #9d3d34;padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0;font-size:15px">
+    <strong>Ne saute pas cette partie.</strong> C'est ce qui permet de revenir à l'ancien site en 2 minutes si quelque chose ne plaît pas.
+  </div>
+
+  <h3 style="font-family:Georgia,serif;font-size:17px;margin:18px 0 6px">C · Envoyer les fichiers (10 minutes)</h3>
+  <table style="margin:0 0 14px">
+    <tbody>
+      <tr><td style="width:26px">☐</td><td>Dans le Finder, j'ouvre le dossier <code>wonderdiina-v2</code> et je sélectionne <strong>tout son contenu</strong> (⌘A)</td></tr>
+      <tr><td>☐</td><td>Sur GitHub : <strong>Add file → Upload files</strong></td></tr>
+      <tr><td>☐</td><td>Je glisse les fichiers dans la zone « Drag files here »</td></tr>
+      <tr><td>☐</td><td>La liste des fichiers s'affiche (patiente : il y en a environ 130)</td></tr>
+      <tr><td>☐</td><td>Message : <code>Nouveau site</code> → <strong>Commit changes</strong></td></tr>
+      <tr><td>☐</td><td>J'attends 2 minutes que GitHub termine</td></tr>
+    </tbody>
+  </table>
+  <div style="background:#fbf3eb;border-left:4px solid #8a4d2b;padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0;font-size:15px">
+    <strong>Si l'upload échoue :</strong> recommence en 3 fois — d'abord le dossier <code>assets</code>, puis <code>en</code>, puis tous les autres fichiers. Le résultat est identique.
+  </div>
+
+  <h3 style="font-family:Georgia,serif;font-size:17px;margin:18px 0 6px">D · Vider le cache (2 minutes)</h3>
+  <table style="margin:0 0 14px">
+    <tbody>
+      <tr><td style="width:26px">☐</td><td>Cloudflare → mon site <code>wonderdiina.com</code></td></tr>
+      <tr><td>☐</td><td><strong>Caching → Configuration → Purge Everything</strong></td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="font-family:Georgia,serif;font-size:17px;margin:18px 0 6px">E · Vérifier en ligne (5 minutes)</h3>
+  <table style="margin:0 0 14px">
+    <tbody>
+      <tr><td style="width:26px">☐</td><td>Safari en navigation privée (⌘⇧N) → <strong>wonderdiina.com</strong></td></tr>
+      <tr><td>☐</td><td>Le nouveau design s'affiche avec mon logo</td></tr>
+      <tr><td>☐</td><td>Je clique <strong>Boutique → Mugs</strong> : les produits s'affichent</td></tr>
+      <tr><td>☐</td><td>J'ajoute un mug au panier et le panier s'ouvre</td></tr>
+      <tr><td>☐</td><td>Le bouton WhatsApp ouvre une conversation avec <strong>+212 6 00 49 91 20</strong></td></tr>
+      <tr><td>☐</td><td>Le bouton <strong>EN</strong> passe le site en anglais</td></tr>
+      <tr><td>☐</td><td>La page « Contact » affiche <code>wonderdiina@gmail.com</code></td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="font-family:Georgia,serif;font-size:17px;margin:18px 0 6px">F · Si quelque chose ne va pas : retour arrière</h3>
+  <table style="margin:0">
+    <tbody>
+      <tr><td style="width:26px">☐</td><td>GitHub → <strong>Branches</strong> → <code>sauvegarde-avant-v2</code> → <strong>Restore</strong></td></tr>
+      <tr><td>☐</td><td>Cloudflare → <strong>Purge Everything</strong></td></tr>
+      <tr><td>☐</td><td>L'ancien site revient en 2 minutes. Je peux recommencer tranquillement.</td></tr>
+    </tbody>
+  </table>
+</div>
+<!-- /CHECKLIST-PUBLICATION -->
+
+<!-- BON-COMPTE-CONFIRME -->
+<div style="background:#f5faf6;border:2px solid #37624a;border-radius:16px;padding:22px 24px;margin:26px 0">
+  <h2 style="font-family:Georgia,serif;font-size:21px;margin:0 0 8px;padding:0;border:0">« GitHub Desktop s'ouvre avec mon compte personnel : est-ce un problème ? »</h2>
+  <p style="margin:0 0 10px"><strong>Non. C'est même la bonne réponse.</strong></p>
+  <p style="margin:0 0 10px">Un compte GitHub est identifié par un <strong>nom d'utilisateur</strong> et par l'e-mail qui y est attaché.
+  Si le site Wonderdiina a été créé avec <code>sadikmeriem81@gmail.com</code>, alors <strong>ce compte personnel
+  EST le compte du site</strong>. Il n'y a pas de « compte professionnel » à part : un seul compte possède le dépôt,
+  et c'est celui-là.</p>
+  <p style="margin:0 0 12px"><strong>Le Gmail de la boutique (<code>wonderdiina@gmail.com</code>) ne sert qu'à recevoir
+  les messages des clientes.</strong> Il n'a rien à voir avec GitHub. Ce sont deux choses séparées :</p>
+  <table style="margin:0 0 12px">
+    <thead><tr><th>À quoi ça sert</th><th>Quelle adresse</th></tr></thead>
+    <tbody>
+      <tr><td>Recevoir les commandes et les messages (le site)</td><td><code>wonderdiina@gmail.com</code></td></tr>
+      <tr><td>Publier le site, gérer le code (GitHub)</td><td><code>sadikmeriem81@gmail.com</code> → compte <strong>sadikmeriem</strong></td></tr>
+    </tbody>
+  </table>
+  <p style="margin:0 0 12px"><strong>La seule preuve qui compte</strong>, en 3 clics :</p>
+  <ol style="margin:0 0 12px">
+    <li>GitHub Desktop → <span class="click">File</span> → <span class="click">Clone repository…</span></li>
+    <li>Onglet <span class="click">GitHub.com</span></li>
+    <li>Est-ce que <strong>wonderdiina-website</strong> apparaît dans la liste ?</li>
+  </ol>
+  <div class="check"><b>Si OUI</b> → tu es sur le bon compte, <b>ne change rien</b>, passe directement à « Méthode B » (clone → copier les fichiers → commit → push).<br>
+  <b>Si NON</b> (liste vide) → c'est l'autre compte, et là seulement il faut suivre la section « Connecter le BON compte ».</div>
+  <div style="background:#fbf3eb;border-left:4px solid #8a4d2b;padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0;font-size:15px">
+    <strong>Faut-il créer un compte GitHub « professionnel » ?</strong> Pas nécessaire. Un compte personnel suffit
+    et c'est le plus simple. Plus tard, si tu veux séparer vie privée et boutique, on pourra créer une
+    <strong>organisation</strong> GitHub et y transférer le dépôt — mais ce n'est pas urgent et ça n'améliore rien
+    pour tes clientes.
+  </div>
+  <div style="background:#fdf6f4;border-left:4px solid #9d3d34;padding:12px 16px;border-radius:0 10px 10px 0;font-size:15px">
+    <strong>Une chose à faire quand même :</strong> active la double authentification sur ce compte
+    (github.com → <span class="click">Settings</span> → <span class="click">Password and authentication</span> → <span class="click">Enable 2FA</span>).
+    C'est lui qui contrôle ton site : sans 2FA, un mot de passe volé suffirait à tout modifier.
+  </div>
+</div>
+<!-- /BON-COMPTE-CONFIRME -->
+
+<!-- COMPTE-GITHUB -->
+<div style="background:#fff;border:2px solid #8a4d2b;border-radius:16px;padding:24px 26px;margin:30px 0">
+  <h2 style="font-family:Georgia,serif;font-size:23px;margin:0 0 6px;padding:0;border:0">Connecter le BON compte GitHub</h2>
+  <p style="margin:0 0 14px;color:#5b5249;font-size:15px">GitHub Desktop ne choisit pas de compte : il ouvre ton navigateur et utilise <strong>le compte GitHub déjà connecté dans ce navigateur</strong>. Si Safari est connecté à un autre compte GitHub (par exemple celui créé avec un Gmail), c'est celui-là qui s'installe. Rien n'est perdu, il suffit de changer de session.</p>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:18px 0 6px">Étape 1 · Savoir quel compte possède le site</h3>
+  <ol>
+    <li>Va sur <strong>github.com</strong> et connecte-toi</li>
+    <li>Clique ton <strong>avatar</strong> en haut à droite → <span class="click">Your repositories</span></li>
+    <li>Cherche <strong>wonderdiina-website</strong> dans la liste</li>
+  </ol>
+  <div class="check"><b>Vérification :</b> le compte qui affiche <strong>wonderdiina-website</strong> dans ses dépôts est le bon.
+  Si c'est <strong>sadikmeriem</strong>, c'est ce compte qu'il faut utiliser. Si le dépôt n'apparaît pas, c'est l'autre compte : déconnecte-toi et reconnecte-toi avec l'autre identifiant.</div>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:18px 0 6px">Étape 2 · Déconnecter le mauvais compte dans le navigateur</h3>
+  <ol>
+    <li>Sur <strong>github.com</strong> (Safari), clique ton <strong>avatar</strong> en haut à droite</li>
+    <li>Tout en bas du menu : <span class="click">Sign out</span></li>
+    <li>La page d'accueil GitHub revient, avec les boutons <span class="click">Sign in</span> / <span class="click">Sign up</span></li>
+    <li>Clique <span class="click">Sign in</span></li>
+    <li>Entre <strong>le nom d'utilisateur</strong> (<code>sadikmeriem</code>) et son mot de passe — <strong>pas</strong> un bouton « Continuer avec Google »</li>
+  </ol>
+  <div class="check"><b>Vérification :</b> en haut à droite, l'avatar affiche bien <strong>sadikmeriem</strong>.</div>
+  <div style="background:#fbf3eb;border-left:4px solid #8a4d2b;padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0;font-size:15px">
+    <strong>Pourquoi c'est arrivé :</strong> un compte GitHub n'est pas défini par un e-mail mais par un <strong>nom d'utilisateur</strong>.
+    Si à un moment tu as cliqué « Continuer avec Google » avec <code>wonderdiina@gmail.com</code>, GitHub a créé
+    un <strong>deuxième compte distinct</strong>. Les deux existent, mais seul <code>sadikmeriem</code> possède le dépôt du site.
+  </div>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:18px 0 6px">Étape 3 · Reconnecter GitHub Desktop avec le bon compte</h3>
+  <ol>
+    <li>Dans <strong>GitHub Desktop</strong> : menu <span class="click">GitHub Desktop</span> (en haut à gauche, à côté de la pomme) → <span class="click">Settings…</span></li>
+    <li>Onglet <span class="click">Accounts</span></li>
+    <li>À côté de GitHub.com, clique <span class="click">Sign out</span></li>
+    <li>Clique <span class="click">Sign in to GitHub.com</span> → <span class="click">Continue with browser</span></li>
+    <li>Le navigateur s'ouvre : <strong>vérifie l'avatar avant de cliquer « Authorize »</strong></li>
+    <li>Si c'est le bon compte → <span class="click">Authorize desktop</span>. Sinon → reviens à l'étape 2</li>
+    <li>GitHub Desktop revient tout seul → <span class="click">Finish</span></li>
+  </ol>
+  <div class="check"><b>Vérification :</b> dans GitHub Desktop, en haut à droite, l'avatar affiche <strong>sadikmeriem</strong>.
+  Puis <span class="click">File</span> → <span class="click">Clone repository…</span> : <strong>wonderdiina-website</strong> doit apparaître dans la liste.</div>
+  <div style="background:#fdf6f4;border-left:4px solid #9d3d34;padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0;font-size:15px">
+    <strong>Le symptôme du mauvais compte :</strong> <code>Clone repository…</code> affiche une liste vide ou ne propose pas
+    <strong>wonderdiina-website</strong>. C'est la preuve que GitHub Desktop est connecté sur l'autre compte.
+  </div>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:18px 0 6px">Si tu ne te souviens pas du mot de passe de sadikmeriem</h3>
+  <ol>
+    <li>Sur la page de connexion GitHub, clique <span class="click">Forgot password?</span></li>
+    <li>Entre l'<strong>e-mail attaché à ce compte</strong> (celui utilisé quand tu as créé le site — pas forcément le Gmail de la boutique)</li>
+    <li>GitHub envoie un lien de réinitialisation</li>
+  </ol>
+  <div class="tip">Si tu ne sais plus quel e-mail est attaché à <code>sadikmeriem</code> : connecte-toi au compte avec lequel le dépôt apparaît,
+  puis <span class="click">Settings</span> → <span class="click">Emails</span> pour le retrouver.</div>
+
+  <div class="check"><b>Rien de grave n'a été fait :</b> se connecter avec le mauvais compte n'envoie aucun fichier et ne modifie
+  aucun site. Ton dépôt est toujours intact sur GitHub. On change simplement de session.</div>
+</div>
+<!-- /COMPTE-GITHUB -->
+
+<!-- METHODE-B -->
+<div style="background:#f5faf6;border:2px solid #37624a;border-radius:16px;padding:24px 26px;margin:30px 0">
+  <h2 style="font-family:Georgia,serif;font-size:23px;margin:0 0 6px;padding:0;border:0">Méthode B (recommandée) — avec GitHub Desktop</h2>
+  <p style="margin:0 0 14px;color:#5b5249;font-size:15px">Au lieu de glisser 136 fichiers dans une page web (ce qui échoue souvent), on installe une petite application qui fait le travail. Une seule fois à configurer, puis 3 clics par mise à jour.</p>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:18px 0 6px">B1 · Installer GitHub Desktop</h3>
+  <ol>
+    <li>Va sur <strong>desktop.github.com</strong></li>
+    <li>Clique <span class="click">Download for macOS</span></li>
+    <li>Ouvre le fichier téléchargé, puis glisse l'icône <strong>GitHub Desktop</strong> dans le dossier <strong>Applications</strong></li>
+    <li>Ouvre l'application (autorise l'ouverture si macOS le demande)</li>
+    <li>Clique <span class="click">Sign in to GitHub.com</span> → ton navigateur s'ouvre → connecte-toi → autorise</li>
+  </ol>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:18px 0 6px">B2 · Créer la sauvegarde de l'ancien site</h3>
+  <ol>
+    <li>Dans GitHub Desktop : menu <span class="click">File</span> → <span class="click">Clone repository…</span></li>
+    <li>Onglet <span class="click">GitHub.com</span> → choisis <strong>wonderdiina-website</strong> → <span class="click">Clone</span></li>
+    <li>Une fenêtre demande où enregistrer : choisis <strong>Documents</strong> → <span class="click">Clone</span></li>
+    <li>L'ancien site est maintenant sur ton Mac, dans <strong>Documents/GitHub/wonderdiina-website</strong></li>
+    <li>En haut, clique le menu qui affiche <span class="click">main</span> → <span class="click">New branch</span></li>
+    <li>Tape <strong>sauvegarde-avant-v2</strong> → <span class="click">Create branch</span></li>
+    <li>Clique <span class="click">Publish branch</span> (en haut à droite)</li>
+  </ol>
+  <div class="check"><b>Vérification :</b> va sur github.com, ouvre ton dépôt, clique <span class="click">Branches</span> : tu dois voir
+  <strong>sauvegarde-avant-v2</strong> dans la liste. <b>Ton ancien site est sauvegardé.</b></div>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:18px 0 6px">B3 · Envoyer le nouveau site</h3>
+  <ol>
+    <li>Reviens sur la branche principale : menu <span class="click">Current branch</span> → clique <strong>main</strong></li>
+    <li><strong>Dans le Finder</strong> : ouvre <strong>Documents/GitHub/wonderdiina-website</strong> (c'est le dossier de l'ancien site)</li>
+    <li>Ouvre une <strong>deuxième fenêtre Finder</strong> : elle contient le dossier <code>wonderdiina-v2</code> téléchargé</li>
+    <li>Dans le dossier <code>wonderdiina-v2</code> : <span class="kbd">⌘</span>+<span class="kbd">A</span> pour tout sélectionner <strong>sauf les 7 fichiers de guide</strong> (voir la liste ci-dessous)</li>
+    <li><strong>Copie</strong> (<span class="kbd">⌘</span>+<span class="kbd">C</span>) puis <strong>colle</strong> (<span class="kbd">⌘</span>+<span class="kbd">V</span>) dans le dossier <strong>wonderdiina-website</strong></li>
+    <li>macOS demande « Un élément portant le même nom existe déjà » → clique <span class="click">Remplacer</span> (ou « Tout remplacer »)</li>
+    <li>Reviens sur GitHub Desktop : tu vois une longue liste de fichiers modifiés</li>
+    <li>En bas à gauche, dans « Summary », écris <code>Nouveau site</code> → clique <span class="click">Commit to main</span></li>
+    <li>Clique <span class="click">Push origin</span></li>
+  </ol>
+
+  <div style="background:#fdf6f4;border-left:4px solid #9d3d34;padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:15px">
+    <strong>Les 7 fichiers à NE PAS copier</strong> (ce sont des guides, ils n'ont rien à faire dans le dépôt) :
+    <code>apercu.html</code>, <code>INSTALLATION-SIMPLE.html</code>, <code>GUIDE-MAC-DEBUTANT.html</code>,
+    <code>GUIDE-MODIFICATIONS.html</code>, <code>VSCODE-DEMARRAGE.md</code>, <code>PLAN-DE-TRAVAIL.md</code>,
+    <code>README.md</code>.
+  </div>
+
+  <div class="check"><b>Vérification :</b> GitHub Desktop affiche <strong>« Last fetched just now »</strong> et plus aucun bouton « Push origin ».
+  Va sur github.com : les fichiers <code>build.py</code>, <code>en/</code> et <code>settings.json</code> doivent apparaître dans le dépôt.</div>
+
+  <div class="tip"><strong>Pour la suite, c'est un jeu d'enfant :</strong> quand tu modifieras un prix, GitHub Desktop affichera les fichiers changés, tu écriras un résumé et tu cliqueras « Commit » puis « Push ». 3 clics.</div>
+</div>
+<!-- /METHODE-B -->
+
+<!-- METHODE-A -->
+<div style="background:#fff;border:2px solid #8a4d2b;border-radius:16px;padding:24px 26px;margin:30px 0">
+  <h2 style="font-family:Georgia,serif;font-size:23px;margin:0 0 6px;padding:0;border:0">Méthode A — sans rien installer (4 paquets)</h2>
+  <p style="margin:0 0 14px;color:#5b5249;font-size:15px">Si tu ne veux pas installer GitHub Desktop. On envoie les fichiers en 4 fois, ce qui évite l'échec du glisser-déposer de 136 fichiers.</p>
+
+  <p><strong>Les 4 paquets</strong> (dans le dossier <code>wonderdiina-livraison</code>) :</p>
+  <table style="margin:12px 0 16px">
+    <thead><tr><th>Paquet</th><th>Contenu</th><th>Poids</th></tr></thead>
+    <tbody>
+      <tr><td><code>PAQUET-1-racine.zip</code></td><td>les 28 fichiers de la racine (index.html, style.css, app.js…)</td><td>0,17 Mo</td></tr>
+      <tr><td><code>PAQUET-2-assets.zip</code></td><td>les 86 images, polices et icônes</td><td>4,47 Mo</td></tr>
+      <tr><td><code>PAQUET-3-en.zip</code></td><td>les 16 pages anglaises</td><td>0,07 Mo</td></tr>
+      <tr><td><code>PAQUET-4-reste.zip</code></td><td>data/, src/, tools/</td><td>0,02 Mo</td></tr>
+    </tbody>
+  </table>
+
+  <div style="background:#fdf6f4;border-left:4px solid #9d3d34;padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:15px">
+    <strong>GitHub n'accepte pas les .zip.</strong> Le .zip sert seulement à garder les dossiers ensemble pendant le téléchargement.
+    Il faut le <strong>décompresser sur ton Mac</strong> avant l'upload : chaque paquet, une fois double-cliqué, donne un dossier que tu glisses dans GitHub.
+  </div>
+
+  <h3 style="font-family:Georgia,serif;font-size:18px;margin:18px 0 6px">Pour chaque paquet, dans cet ordre : 1 → 2 → 3 → 4</h3>
+  <ol>
+    <li>Double-clique sur <code>PAQUET-1-racine.zip</code> : il crée un dossier <code>PAQUET-1-racine</code></li>
+    <li>Ouvre ce dossier. Tu vois les fichiers : <code>index.html</code>, <code>style.css</code>, etc.</li>
+    <li>Sur GitHub : <span class="click">Add file</span> → <span class="click">Upload files</span></li>
+    <li>Dans le Finder : <span class="kbd">⌘</span>+<span class="kbd">A</span> pour tout sélectionner</li>
+    <li>Glisse les fichiers dans la page GitHub (zone « Drag files here »)</li>
+    <li>Message : <code>Nouveau site — partie 1</code> → <span class="click">Commit changes</span></li>
+    <li>Attends 1 minute, puis recommence avec le paquet 2 (message : <code>partie 2</code>), etc.</li>
+  </ol>
+
+  <div class="check"><b>Vérification après les 4 paquets :</b> sur github.com, tu dois voir à la racine du dépôt
+  <code>index.html</code>, <code>style.css</code>, <code>app.js</code>, <code>build.py</code>, <code>settings.json</code>,
+  plus les dossiers <code>assets</code>, <code>en</code>, <code>data</code>, <code>src</code>, <code>tools</code>.</div>
+
+  <div style="background:#fbf3eb;border-left:4px solid #8a4d2b;padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:15px">
+    <strong>Le paquet 2 est le plus long</strong> (86 images, 4,5 Mo) : compte 2 à 3 minutes d'upload. Ne ferme pas la page, ne clique pas deux fois.
+  </div>
+</div>
+<!-- /METHODE-A -->
+
+
+  <h2 class="step"><span class="n">7</span>Mettre le site en ligne (méthode A : navigateur seulement)</h2>
   <p>Dernière étape. On remplace l'ancien site par le nouveau, avec une sauvegarde.</p>
 
   <h3>7.1 — Sauvegarder l'ancien (2 minutes) — <em>à ne pas sauter</em></h3>

@@ -4,124 +4,625 @@
     {
       "slug": "agenda",
       "img": "/assets/images/categories/agenda-notebooks.webp",
-      "fr": { "name": "Agendas & carnets", "tagline": "Planners, carnets de poche et marque-pages", "intro": "Des carnets reliés et imprimés à la main à Agadir, pensés pour organiser une année entière sans la surcharger." },
-      "en": { "name": "Planners & notebooks", "tagline": "Planners, pocket notebooks and bookmarks", "intro": "Hand-bound and hand-printed notebooks made in Agadir, designed to organise a whole year without the clutter." }
+      "fr": {
+        "name": "Agendas & carnets",
+        "tagline": "Planners, carnets de poche et marque-pages",
+        "intro": "Des carnets reliés et imprimés à la main à Agadir, pensés pour organiser une année entière sans la surcharger."
+      },
+      "en": {
+        "name": "Planners & notebooks",
+        "tagline": "Planners, pocket notebooks and bookmarks",
+        "intro": "Hand-bound and hand-printed notebooks made in Agadir, designed to organise a whole year without the clutter."
+      }
     },
     {
       "slug": "mugs",
       "img": "/assets/images/categories/mugs.webp",
-      "fr": { "name": "Mugs & tasses", "tagline": "Mugs personnalisés et sets de dessous de verre", "intro": "Céramique émaillée, motifs choisis avec vous, prénom gravé sur demande. Le cadeau qui sert tous les matins." },
-      "en": { "name": "Mugs & cups", "tagline": "Personalised mugs and coaster sets", "intro": "Glazed ceramic, patterns chosen with you, a name engraved on request. The gift that gets used every morning." }
+      "fr": {
+        "name": "Mugs & tasses",
+        "tagline": "Mugs personnalisés et sets de dessous de verre",
+        "intro": "Céramique émaillée, motifs choisis avec vous, prénom gravé sur demande. Le cadeau qui sert tous les matins."
+      },
+      "en": {
+        "name": "Mugs & cups",
+        "tagline": "Personalised mugs and coaster sets",
+        "intro": "Glazed ceramic, patterns chosen with you, a name engraved on request. The gift that gets used every morning."
+      }
     },
     {
       "slug": "tshirts",
       "img": "/assets/images/categories/tshirts.webp",
-      "fr": { "name": "T-shirts & textile", "tagline": "Oversize, hoodies, casquettes et tote bags", "intro": "Coton épais, coupe confortable, impression réalisée à la commande. Tailles de XS à XXL." },
-      "en": { "name": "T-shirts & apparel", "tagline": "Oversize tees, hoodies, caps and totes", "intro": "Heavy cotton, relaxed fit, printed to order. Sizes XS to XXL." }
+      "fr": {
+        "name": "T-shirts & textile",
+        "tagline": "Oversize, hoodies, casquettes et tote bags",
+        "intro": "Coton épais, coupe confortable, impression réalisée à la commande. Tailles de XS à XXL."
+      },
+      "en": {
+        "name": "T-shirts & apparel",
+        "tagline": "Oversize tees, hoodies, caps and totes",
+        "intro": "Heavy cotton, relaxed fit, printed to order. Sizes XS to XXL."
+      }
     },
     {
       "slug": "keychains",
       "img": "/assets/images/categories/keychains.webp",
-      "fr": { "name": "Porte-clés & accessoires", "tagline": "Acrylique, boho, coques et stylos personnalisés", "intro": "Les petits objets qu'on offre quand on veut faire plaisir sans se tromper : porte-clés, coques, badges, stylos." },
-      "en": { "name": "Keychains & accessories", "tagline": "Acrylic, boho, phone cases and custom pens", "intro": "The little gifts you give when you want to get it right: keychains, phone cases, badges, pens." }
+      "fr": {
+        "name": "Porte-clés & accessoires",
+        "tagline": "Acrylique, boho, coques et stylos personnalisés",
+        "intro": "Les petits objets qu'on offre quand on veut faire plaisir sans se tromper : porte-clés, coques, badges, stylos."
+      },
+      "en": {
+        "name": "Keychains & accessories",
+        "tagline": "Acrylic, boho, phone cases and custom pens",
+        "intro": "The little gifts you give when you want to get it right: keychains, phone cases, badges, pens."
+      }
     },
     {
       "slug": "gifts",
       "img": "/assets/images/categories/gifts.webp",
-      "fr": { "name": "Cadeaux & déco", "tagline": "Cadres, stickers, gourdes, calendriers de bureau", "intro": "Des objets utiles et jolis, à personnaliser avec un prénom, une date ou une photo." },
-      "en": { "name": "Gifts & decor", "tagline": "Frames, stickers, bottles, desk calendars", "intro": "Useful, pretty objects you can personalise with a name, a date or a photo." }
+      "fr": {
+        "name": "Cadeaux & déco",
+        "tagline": "Cadres, stickers, gourdes, calendriers de bureau",
+        "intro": "Des objets utiles et jolis, à personnaliser avec un prénom, une date ou une photo."
+      },
+      "en": {
+        "name": "Gifts & decor",
+        "tagline": "Frames, stickers, bottles, desk calendars",
+        "intro": "Useful, pretty objects you can personalise with a name, a date or a photo."
+      }
     },
     {
       "slug": "packages",
       "img": "/assets/images/categories/packages.webp",
-      "fr": { "name": "Coffrets cadeaux", "tagline": "Des ensembles prêts à offrir, déjà emballés", "intro": "Trois coffrets composés à la main, présentés dans une boîte prête à offrir. Idéal quand on manque d'idée." },
-      "en": { "name": "Gift sets", "tagline": "Ready-to-give bundles, already wrapped", "intro": "Three hand-assembled sets in a ready-to-give box. Perfect when you are out of ideas." }
+      "fr": {
+        "name": "Coffrets cadeaux",
+        "tagline": "Des ensembles prêts à offrir, déjà emballés",
+        "intro": "Trois coffrets composés à la main, présentés dans une boîte prête à offrir. Idéal quand on manque d'idée."
+      },
+      "en": {
+        "name": "Gift sets",
+        "tagline": "Ready-to-give bundles, already wrapped",
+        "intro": "Three hand-assembled sets in a ready-to-give box. Perfect when you are out of ideas."
+      }
     }
   ],
   "products": [
-    { "sku": "agenda2025", "cat": "agenda", "price": 120, "img": "/assets/images/agenda/agenda-2025.webp", "perso": true, "persoMax": 24,
-      "fr": { "name": "Agenda 2025", "desc": "Agenda annuel relié à la main, couverture rigide, papier ivoire. Personnalisable avec un prénom." },
-      "en": { "name": "2025 Planner", "desc": "Hand-bound yearly planner, hard cover, ivory paper. Can be personalised with a name." } },
-    { "sku": "notebook-a5", "cat": "agenda", "price": 45, "img": "/assets/images/agenda/notebook-a5.webp", "perso": false,
-      "fr": { "name": "Carnet A5", "desc": "Carnet 120 pages, couverture souple, parfait pour les notes du quotidien." },
-      "en": { "name": "A5 Notebook", "desc": "120-page notebook, soft cover, perfect for everyday notes." } },
-    { "sku": "spiral-planner", "cat": "agenda", "price": 75, "img": "/assets/images/agenda/spiral-planner.webp", "perso": true, "persoMax": 20,
-      "fr": { "name": "Planner spirale", "desc": "Planner à spirale avec pages semaine, onglets et zone de notes." },
-      "en": { "name": "Spiral Planner", "desc": "Spiral planner with weekly pages, tabs and a notes area." } },
-    { "sku": "pocket-a6", "cat": "agenda", "price": 45, "priceFrom": true, "img": "/assets/images/agenda/pocket-agenda.webp", "perso": false,
-      "fr": { "name": "Agenda / carnet de poche A6", "desc": "Format poche qui tient dans n'importe quel sac. Deux finitions disponibles." },
-      "en": { "name": "A6 pocket planner", "desc": "Pocket format that fits in any bag. Two finishes available." } },
-    { "sku": "bookmark-custom", "cat": "agenda", "price": 5, "priceFrom": true, "img": "/assets/images/agenda/bookmark-custom.webp", "perso": true, "persoMax": 20,
-      "fr": { "name": "Marque-page imprimé", "desc": "Marque-page cartonné imprimé avec le texte ou le motif de votre choix." },
-      "en": { "name": "Printed bookmark", "desc": "Card bookmark printed with the text or pattern of your choice." } },
-
-    { "sku": "mug-white", "cat": "mugs", "price": 60, "img": "/assets/images/mugs/mug-white.webp", "perso": false,
-      "fr": { "name": "Mug blanc", "desc": "Mug céramique 330 ml, émail blanc mat, passe au lave-vaisselle." },
-      "en": { "name": "White mug", "desc": "330 ml ceramic mug, matte white glaze, dishwasher safe." } },
-    { "sku": "mug-custom", "cat": "mugs", "price": 90, "img": "/assets/images/mugs/mug-custom.webp", "perso": true, "persoMax": 20,
-      "fr": { "name": "Mug personnalisé", "desc": "Mug 330 ml avec prénom, date ou petit mot, réalisé à la main. Notre best-seller." },
-      "en": { "name": "Custom mug", "desc": "330 ml mug with a name, date or short message, made by hand. Our best-seller." } },
-    { "sku": "coaster-set", "cat": "mugs", "price": 50, "priceFrom": true, "img": "/assets/images/mugs/coaster-set.webp", "perso": true, "persoMax": 16,
-      "fr": { "name": "Set de 4 dessous de verre", "desc": "Quatre dessous de verre assortis au mug, personnalisables." },
-      "en": { "name": "Set of 4 coasters", "desc": "Four coasters matching the mug, personalisable." } },
-
-    { "sku": "tshirt-oversize", "cat": "tshirts", "price": 120, "img": "/assets/images/tshirts/tshirt-oversize.webp", "perso": false,
-      "fr": { "name": "T-shirt oversize", "desc": "Coton épais 240 g, coupe oversize, disponible du XS au XXL." },
-      "en": { "name": "Oversize T-shirt", "desc": "Heavy 240 g cotton, oversize fit, XS to XXL." } },
-    { "sku": "tshirt-printed", "cat": "tshirts", "price": 140, "img": "/assets/images/tshirts/tshirt-printed.webp", "perso": true, "persoMax": 30,
-      "fr": { "name": "T-shirt imprimé", "desc": "Impression de votre texte ou visuel, réalisée à la commande." },
-      "en": { "name": "Printed T-shirt", "desc": "Your text or artwork printed to order." } },
-    { "sku": "hoodie-custom", "cat": "tshirts", "price": 200, "priceFrom": true, "img": "/assets/images/tshirts/hoodie-custom.webp", "perso": true, "persoMax": 30,
-      "fr": { "name": "Hoodie personnalisé", "desc": "Sweat à capuche molletonné, broderie ou impression au choix." },
-      "en": { "name": "Custom hoodie", "desc": "Fleece hoodie, embroidery or print as you prefer." } },
-    { "sku": "cap-custom", "cat": "tshirts", "price": 80, "priceFrom": true, "img": "/assets/images/tshirts/cap-custom.webp", "perso": true, "persoMax": 16,
-      "fr": { "name": "Casquette personnalisée", "desc": "Casquette brodée avec initiales ou petit logo." },
-      "en": { "name": "Custom cap", "desc": "Embroidered cap with initials or a small logo." } },
-
-    { "sku": "keychain-acrylic", "cat": "keychains", "price": 25, "priceFrom": true, "img": "/assets/images/keychains/keychain-acrylic.webp", "perso": true, "persoMax": 12,
-      "fr": { "name": "Porte-clés acrylique", "desc": "Porte-clés découpé au laser, prénom ou petite illustration." },
-      "en": { "name": "Acrylic keychain", "desc": "Laser-cut keychain, a name or a small illustration." } },
-    { "sku": "keychain-boho", "cat": "keychains", "price": 35, "img": "/assets/images/keychains/keychain-boho.webp", "perso": false,
-      "fr": { "name": "Porte-clés boho", "desc": "Perles, pompons et breloques assemblés à la main, pièce unique." },
-      "en": { "name": "Boho keychain", "desc": "Beads, pom-poms and charms assembled by hand, one of a kind." } },
-    { "sku": "phonecase-custom", "cat": "keychains", "price": 35, "priceFrom": true, "img": "/assets/images/keychains/phonecase-custom.webp", "perso": true, "persoMax": 24,
-      "fr": { "name": "Coque téléphone personnalisée", "desc": "Coque imprimée avec photo ou texte. Indiquez le modèle de téléphone." },
-      "en": { "name": "Custom phone case", "desc": "Case printed with a photo or text. Tell us your phone model." } },
-    { "sku": "pen-custom", "cat": "keychains", "price": 20, "priceFrom": true, "img": "/assets/images/keychains/pen-custom.webp", "perso": true, "persoMax": 16,
-      "fr": { "name": "Stylo personnalisé", "desc": "Stylo gravé au prénom, parfait pour les cadeaux d'équipe." },
-      "en": { "name": "Personalised pen", "desc": "Name-engraved pen, perfect for team gifts." } },
-    { "sku": "badge-custom", "cat": "keychains", "price": 20, "priceFrom": true, "img": "/assets/images/keychains/badge-custom.webp", "perso": true, "persoMax": 16,
-      "fr": { "name": "Badge / pin personnalisé", "desc": "Badge rond ou pin's avec le texte de votre choix." },
-      "en": { "name": "Custom badge / pin", "desc": "Round badge or pin with the text of your choice." } },
-
-    { "sku": "giftbox-small", "cat": "gifts", "price": 80, "img": "/assets/images/gifts/giftbox-small.webp", "perso": false,
-      "fr": { "name": "Petite boîte cadeau", "desc": "Boîte garnie d'une sélection de petites pièces faites main." },
-      "en": { "name": "Small gift box", "desc": "Box filled with a selection of small handmade pieces." } },
-    { "sku": "frame-mini", "cat": "gifts", "price": 50, "img": "/assets/images/gifts/frame-mini.webp", "perso": true, "persoMax": 24,
-      "fr": { "name": "Mini cadre / cadre aimanté", "desc": "Petit cadre pour une photo, un mot ou une date importante." },
-      "en": { "name": "Mini / magnetic frame", "desc": "Small frame for a photo, a message or an important date." } },
-    { "sku": "stickers-pack", "cat": "gifts", "price": 60, "priceFrom": true, "img": "/assets/images/gifts/stickers-pack.webp", "perso": true, "persoMax": 24,
-      "fr": { "name": "Planche de stickers", "desc": "Stickers vinyle découpés à la main, à partir de vos idées." },
-      "en": { "name": "Sticker sheet", "desc": "Hand-cut vinyl stickers, made from your ideas." } },
-    { "sku": "bottle-custom", "cat": "gifts", "price": 100, "priceFrom": true, "img": "/assets/images/gifts/bottle-custom.webp", "perso": true, "persoMax": 16,
-      "fr": { "name": "Gourde / bouteille personnalisée", "desc": "Bouteille isotherme gravée au prénom, format 500 ml ou 750 ml." },
-      "en": { "name": "Custom bottle / flask", "desc": "Insulated bottle engraved with a name, 500 ml or 750 ml." } },
-    { "sku": "mousepad-custom", "cat": "gifts", "price": 40, "priceFrom": true, "img": "/assets/images/gifts/mousepad-custom.webp", "perso": true, "persoMax": 24,
-      "fr": { "name": "Tapis de souris personnalisé", "desc": "Tapis imprimé avec votre visuel, base antidérapante." },
-      "en": { "name": "Custom mousepad", "desc": "Mousepad printed with your artwork, non-slip base." } },
-    { "sku": "desk-calendar", "cat": "gifts", "price": 70, "priceFrom": true, "img": "/assets/images/gifts/desk-calendar.webp", "perso": true, "persoMax": 24,
-      "fr": { "name": "Calendrier de bureau", "desc": "Calendrier A5 ou A4 posé sur un support bois." },
-      "en": { "name": "Desk calendar", "desc": "A5 or A4 calendar on a wooden stand." } },
-
-    { "sku": "gift-pack", "cat": "packages", "price": 140, "img": "/assets/images/packages/gift-pack.webp", "perso": true, "persoMax": 24,
-      "fr": { "name": "Coffret Mug + carnet", "desc": "Un mug personnalisé et un carnet A5, dans une boîte prête à offrir." },
-      "en": { "name": "Mug + notebook set", "desc": "A personalised mug and an A5 notebook in a ready-to-give box." } },
-    { "sku": "deluxe-pack", "cat": "packages", "price": 160, "img": "/assets/images/packages/deluxe-pack.webp", "perso": true, "persoMax": 24,
-      "fr": { "name": "Coffret Deluxe", "desc": "Carnet + porte-clés + stickers, le coffret complet pour faire plaisir." },
-      "en": { "name": "Deluxe set", "desc": "Notebook + keychain + stickers, the complete gift set." } },
-    { "sku": "office-pack", "cat": "packages", "price": 100, "priceFrom": true, "img": "/assets/images/packages/office-pack.webp", "perso": true, "persoMax": 24,
-      "fr": { "name": "Coffret bureau", "desc": "Stylo + bloc-notes + tapis de souris, pour un bureau qui ressemble à son propriétaire." },
-      "en": { "name": "Office set", "desc": "Pen + notepad + mousepad, for a desk that looks like its owner." } }
+    {
+      "sku": "agenda2025",
+      "cat": "agenda",
+      "price": 120,
+      "img": "/assets/images/agenda/agenda-2025.webp",
+      "perso": true,
+      "persoMax": 24,
+      "fr": {
+        "name": "Agenda 2025",
+        "desc": "Agenda annuel relié à la main, couverture rigide, papier ivoire. Personnalisable avec un prénom."
+      },
+      "en": {
+        "name": "2025 Planner",
+        "desc": "Hand-bound yearly planner, hard cover, ivory paper. Can be personalised with a name."
+      }
+    },
+    {
+      "sku": "notebook-a5",
+      "cat": "agenda",
+      "price": 45,
+      "img": "/assets/images/agenda/notebook-a5.webp",
+      "perso": false,
+      "fr": {
+        "name": "Carnet A5",
+        "desc": "Carnet 120 pages, couverture souple, parfait pour les notes du quotidien."
+      },
+      "en": {
+        "name": "A5 Notebook",
+        "desc": "120-page notebook, soft cover, perfect for everyday notes."
+      }
+    },
+    {
+      "sku": "spiral-planner",
+      "cat": "agenda",
+      "price": 75,
+      "img": "/assets/images/agenda/spiral-planner.webp",
+      "perso": true,
+      "persoMax": 20,
+      "fr": {
+        "name": "Planner spirale",
+        "desc": "Planner à spirale avec pages semaine, onglets et zone de notes."
+      },
+      "en": {
+        "name": "Spiral Planner",
+        "desc": "Spiral planner with weekly pages, tabs and a notes area."
+      }
+    },
+    {
+      "sku": "pocket-a6",
+      "cat": "agenda",
+      "price": 45,
+      "priceFrom": true,
+      "img": "/assets/images/agenda/pocket-agenda.webp",
+      "perso": false,
+      "fr": {
+        "name": "Agenda / carnet de poche A6",
+        "desc": "Format poche qui tient dans n'importe quel sac. Deux finitions disponibles."
+      },
+      "en": {
+        "name": "A6 pocket planner",
+        "desc": "Pocket format that fits in any bag. Two finishes available."
+      }
+    },
+    {
+      "sku": "bookmark-custom",
+      "cat": "agenda",
+      "price": 5,
+      "priceFrom": true,
+      "img": "/assets/images/agenda/bookmark-custom.webp",
+      "perso": true,
+      "persoMax": 20,
+      "fr": {
+        "name": "Marque-page imprimé",
+        "desc": "Marque-page cartonné imprimé avec le texte ou le motif de votre choix."
+      },
+      "en": {
+        "name": "Printed bookmark",
+        "desc": "Card bookmark printed with the text or pattern of your choice."
+      }
+    },
+    {
+      "sku": "mug-white",
+      "cat": "mugs",
+      "price": 60,
+      "img": "/assets/images/mugs/mug-white.webp",
+      "perso": false,
+      "fr": {
+        "name": "Mug blanc",
+        "desc": "Mug céramique 330 ml, émail blanc mat, passe au lave-vaisselle."
+      },
+      "en": {
+        "name": "White mug",
+        "desc": "330 ml ceramic mug, matte white glaze, dishwasher safe."
+      }
+    },
+    {
+      "sku": "mug-custom",
+      "cat": "mugs",
+      "price": 90,
+      "img": "/assets/images/mugs/mug-custom.webp",
+      "perso": true,
+      "persoMax": 20,
+      "fr": {
+        "name": "Mug personnalisé",
+        "desc": "Mug 330 ml avec prénom, date ou petit mot, réalisé à la main. Notre best-seller."
+      },
+      "en": {
+        "name": "Custom mug",
+        "desc": "330 ml mug with a name, date or short message, made by hand. Our best-seller."
+      }
+    },
+    {
+      "sku": "coaster-set",
+      "cat": "mugs",
+      "price": 50,
+      "priceFrom": true,
+      "img": "/assets/images/mugs/coaster-set.webp",
+      "perso": true,
+      "persoMax": 16,
+      "fr": {
+        "name": "Set de 4 dessous de verre",
+        "desc": "Quatre dessous de verre assortis au mug, personnalisables."
+      },
+      "en": {
+        "name": "Set of 4 coasters",
+        "desc": "Four coasters matching the mug, personalisable."
+      }
+    },
+    {
+      "sku": "tshirt-oversize",
+      "cat": "tshirts",
+      "price": 120,
+      "img": "/assets/images/tshirts/tshirt-oversize.webp",
+      "perso": false,
+      "fr": {
+        "name": "T-shirt oversize",
+        "desc": "Coton épais 240 g, coupe oversize, disponible du XS au XXL."
+      },
+      "en": {
+        "name": "Oversize T-shirt",
+        "desc": "Heavy 240 g cotton, oversize fit, XS to XXL."
+      }
+    },
+    {
+      "sku": "tshirt-printed",
+      "cat": "tshirts",
+      "price": 140,
+      "img": "/assets/images/tshirts/tshirt-printed.webp",
+      "perso": true,
+      "persoMax": 30,
+      "fr": {
+        "name": "T-shirt imprimé",
+        "desc": "Impression de votre texte ou visuel, réalisée à la commande."
+      },
+      "en": {
+        "name": "Printed T-shirt",
+        "desc": "Your text or artwork printed to order."
+      }
+    },
+    {
+      "sku": "hoodie-custom",
+      "cat": "tshirts",
+      "price": 200,
+      "priceFrom": true,
+      "img": "/assets/images/tshirts/hoodie-custom.webp",
+      "perso": true,
+      "persoMax": 30,
+      "fr": {
+        "name": "Hoodie personnalisé",
+        "desc": "Sweat à capuche molletonné, broderie ou impression au choix."
+      },
+      "en": {
+        "name": "Custom hoodie",
+        "desc": "Fleece hoodie, embroidery or print as you prefer."
+      }
+    },
+    {
+      "sku": "cap-custom",
+      "cat": "tshirts",
+      "price": 80,
+      "priceFrom": true,
+      "img": "/assets/images/tshirts/cap-custom.webp",
+      "perso": true,
+      "persoMax": 16,
+      "fr": {
+        "name": "Casquette personnalisée",
+        "desc": "Casquette brodée avec initiales ou petit logo."
+      },
+      "en": {
+        "name": "Custom cap",
+        "desc": "Embroidered cap with initials or a small logo."
+      }
+    },
+    {
+      "sku": "keychain-acrylic",
+      "cat": "keychains",
+      "price": 25,
+      "priceFrom": true,
+      "img": "/assets/images/keychains/keychain-acrylic.webp",
+      "perso": true,
+      "persoMax": 12,
+      "fr": {
+        "name": "Porte-clés acrylique",
+        "desc": "Porte-clés découpé au laser, prénom ou petite illustration."
+      },
+      "en": {
+        "name": "Acrylic keychain",
+        "desc": "Laser-cut keychain, a name or a small illustration."
+      }
+    },
+    {
+      "sku": "keychain-boho",
+      "cat": "keychains",
+      "price": 35,
+      "img": "/assets/images/keychains/keychain-boho.webp",
+      "perso": false,
+      "fr": {
+        "name": "Porte-clés boho",
+        "desc": "Perles, pompons et breloques assemblés à la main, pièce unique."
+      },
+      "en": {
+        "name": "Boho keychain",
+        "desc": "Beads, pom-poms and charms assembled by hand, one of a kind."
+      }
+    },
+    {
+      "sku": "phonecase-custom",
+      "cat": "keychains",
+      "price": 35,
+      "priceFrom": true,
+      "img": "/assets/images/keychains/phonecase-custom.webp",
+      "perso": true,
+      "persoMax": 24,
+      "fr": {
+        "name": "Coque téléphone personnalisée",
+        "desc": "Coque imprimée avec photo ou texte. Indiquez le modèle de téléphone."
+      },
+      "en": {
+        "name": "Custom phone case",
+        "desc": "Case printed with a photo or text. Tell us your phone model."
+      }
+    },
+    {
+      "sku": "pen-custom",
+      "cat": "keychains",
+      "price": 20,
+      "priceFrom": true,
+      "img": "/assets/images/keychains/pen-custom.webp",
+      "perso": true,
+      "persoMax": 16,
+      "fr": {
+        "name": "Stylo personnalisé",
+        "desc": "Stylo gravé au prénom, parfait pour les cadeaux d'équipe."
+      },
+      "en": {
+        "name": "Personalised pen",
+        "desc": "Name-engraved pen, perfect for team gifts."
+      }
+    },
+    {
+      "sku": "badge-custom",
+      "cat": "keychains",
+      "price": 20,
+      "priceFrom": true,
+      "img": "/assets/images/keychains/badge-custom.webp",
+      "perso": true,
+      "persoMax": 16,
+      "fr": {
+        "name": "Badge / pin personnalisé",
+        "desc": "Badge rond ou pin's avec le texte de votre choix."
+      },
+      "en": {
+        "name": "Custom badge / pin",
+        "desc": "Round badge or pin with the text of your choice."
+      }
+    },
+    {
+      "sku": "giftbox-small",
+      "cat": "gifts",
+      "price": 80,
+      "img": "/assets/images/gifts/giftbox-small.webp",
+      "perso": false,
+      "fr": {
+        "name": "Petite boîte cadeau",
+        "desc": "Boîte garnie d'une sélection de petites pièces faites main."
+      },
+      "en": {
+        "name": "Small gift box",
+        "desc": "Box filled with a selection of small handmade pieces."
+      }
+    },
+    {
+      "sku": "frame-mini",
+      "cat": "gifts",
+      "price": 50,
+      "img": "/assets/images/gifts/frame-mini.webp",
+      "perso": true,
+      "persoMax": 24,
+      "fr": {
+        "name": "Mini cadre / cadre aimanté",
+        "desc": "Petit cadre pour une photo, un mot ou une date importante."
+      },
+      "en": {
+        "name": "Mini / magnetic frame",
+        "desc": "Small frame for a photo, a message or an important date."
+      }
+    },
+    {
+      "sku": "stickers-pack",
+      "cat": "gifts",
+      "price": 60,
+      "priceFrom": true,
+      "img": "/assets/images/gifts/stickers-pack.webp",
+      "perso": true,
+      "persoMax": 24,
+      "fr": {
+        "name": "Planche de stickers",
+        "desc": "Stickers vinyle découpés à la main, à partir de vos idées."
+      },
+      "en": {
+        "name": "Sticker sheet",
+        "desc": "Hand-cut vinyl stickers, made from your ideas."
+      }
+    },
+    {
+      "sku": "bottle-custom",
+      "cat": "gifts",
+      "price": 100,
+      "priceFrom": true,
+      "img": "/assets/images/gifts/bottle-custom.webp",
+      "perso": true,
+      "persoMax": 16,
+      "fr": {
+        "name": "Gourde / bouteille personnalisée",
+        "desc": "Bouteille isotherme gravée au prénom, format 500 ml ou 750 ml."
+      },
+      "en": {
+        "name": "Custom bottle / flask",
+        "desc": "Insulated bottle engraved with a name, 500 ml or 750 ml."
+      }
+    },
+    {
+      "sku": "mousepad-custom",
+      "cat": "gifts",
+      "price": 40,
+      "priceFrom": true,
+      "img": "/assets/images/gifts/mousepad-custom.webp",
+      "perso": true,
+      "persoMax": 24,
+      "fr": {
+        "name": "Tapis de souris personnalisé",
+        "desc": "Tapis imprimé avec votre visuel, base antidérapante."
+      },
+      "en": {
+        "name": "Custom mousepad",
+        "desc": "Mousepad printed with your artwork, non-slip base."
+      }
+    },
+    {
+      "sku": "desk-calendar",
+      "cat": "gifts",
+      "price": 70,
+      "priceFrom": true,
+      "img": "/assets/images/gifts/desk-calendar.webp",
+      "perso": true,
+      "persoMax": 24,
+      "fr": {
+        "name": "Calendrier de bureau",
+        "desc": "Calendrier A5 ou A4 posé sur un support bois."
+      },
+      "en": {
+        "name": "Desk calendar",
+        "desc": "A5 or A4 calendar on a wooden stand."
+      }
+    },
+    {
+      "sku": "gift-pack",
+      "cat": "packages",
+      "price": 140,
+      "img": "/assets/images/packages/gift-pack.webp",
+      "perso": true,
+      "persoMax": 24,
+      "fr": {
+        "name": "Coffret Mug + carnet",
+        "desc": "Un mug personnalisé et un carnet A5, dans une boîte prête à offrir."
+      },
+      "en": {
+        "name": "Mug + notebook set",
+        "desc": "A personalised mug and an A5 notebook in a ready-to-give box."
+      }
+    },
+    {
+      "sku": "deluxe-pack",
+      "cat": "packages",
+      "price": 160,
+      "img": "/assets/images/packages/deluxe-pack.webp",
+      "perso": true,
+      "persoMax": 24,
+      "fr": {
+        "name": "Coffret Deluxe",
+        "desc": "Carnet + porte-clés + stickers, le coffret complet pour faire plaisir."
+      },
+      "en": {
+        "name": "Deluxe set",
+        "desc": "Notebook + keychain + stickers, the complete gift set."
+      }
+    },
+    {
+      "sku": "office-pack",
+      "cat": "packages",
+      "price": 100,
+      "priceFrom": true,
+      "img": "/assets/images/packages/office-pack.webp",
+      "perso": true,
+      "persoMax": 24,
+      "fr": {
+        "name": "Coffret bureau",
+        "desc": "Stylo + bloc-notes + tapis de souris, pour un bureau qui ressemble à son propriétaire."
+      },
+      "en": {
+        "name": "Office set",
+        "desc": "Pen + notepad + mousepad, for a desk that looks like its owner."
+      }
+    },
+    {
+      "sku": "verre-hagia",
+      "cat": "mugs",
+      "price": 85,
+      "img": "/assets/images/mugs/verre-hagia.webp",
+      "perso": false,
+      "fr": {
+        "name": "Verre à café Hagia Sophia",
+        "desc": "Grand verre à café 450 ml, décor Hortensia et Lavande, avec paille en verre réutilisable. Idée cadeau toute prête."
+      },
+      "en": {
+        "name": "Hagia Sophia glass tumbler",
+        "desc": "Large 450 ml glass tumbler with hydrangea and lavender design, with a reusable glass straw. A ready-made gift idea."
+      }
+    },
+    {
+      "sku": "verre-palestine",
+      "cat": "mugs",
+      "price": 85,
+      "img": "/assets/images/mugs/verre-palestine.webp",
+      "perso": false,
+      "fr": {
+        "name": "Verre Palestine",
+        "desc": "Grand verre à café 450 ml avec couvercle bambou et paille bleue, décoré de stickers Palestine. Un objet engagé à offrir."
+      },
+      "en": {
+        "name": "Palestine glass tumbler",
+        "desc": "Large 450 ml glass tumbler with bamboo lid and blue straw, decorated with Palestine stickers. A meaningful gift."
+      }
+    },
+    {
+      "sku": "verre-lavande",
+      "cat": "mugs",
+      "price": 85,
+      "img": "/assets/images/mugs/verre-lavande.webp",
+      "perso": false,
+      "fr": {
+        "name": "Verre à anse lavande",
+        "desc": "Verre à café 450 ml avec anse bleue, décor de lavande et étiquette bleue. Paille en verre incluse."
+      },
+      "en": {
+        "name": "Lavender handled tumbler",
+        "desc": "450 ml glass tumbler with a blue handle, lavender design and blue tag. Glass straw included."
+      }
+    },
+    {
+      "sku": "coffret-rose",
+      "cat": "packages",
+      "price": 120,
+      "img": "/assets/images/packages/coffret-rose.webp",
+      "perso": true,
+      "persoMax": 20,
+      "fr": {
+        "name": "Coffret rose — Carnets, stylo et marque-page",
+        "desc": "Carnet crème « Rêve, planifie, accomplis », deux blocs-notes roses, stylo pastel et marque-page fleuri : tout l'ensemble dans une boîte prête à offrir. Personnalisable avec un prénom."
+      },
+      "en": {
+        "name": "Pink set — Notebooks, pen and bookmark",
+        "desc": "Cream notebook reading 'Dream, plan, achieve', two pink notepads, a pastel pen and a floral bookmark: the whole set in a ready-to-give box. Can be personalised with a name."
+      }
+    },
+    {
+      "sku": "tasse-transparente",
+      "cat": "mugs",
+      "price": 70,
+      "img": "/assets/images/mugs/tasse-transparente.webp",
+      "perso": false,
+      "fr": {
+        "name": "Tasse en verre Good Vibes",
+        "desc": "Double paroi en verre soufflé, motif soleil et nuage gravé. Le thé reste chaud, la main ne brûle pas."
+      },
+      "en": {
+        "name": "Good Vibes glass mug",
+        "desc": "Double-walled blown glass with an engraved sun and cloud design. Tea stays hot, the hand stays cool."
+      }
+    },
+    {
+      "sku": "carnet-creme",
+      "cat": "agenda",
+      "price": 45,
+      "img": "/assets/images/agenda/carnet-creme.webp",
+      "perso": true,
+      "persoMax": 20,
+      "fr": {
+        "name": "Carnet crème à message",
+        "desc": "Carnet crème souple, couverture imprimée « Rêve, planifie, accomplis ». Personnalisable avec un prénom."
+      },
+      "en": {
+        "name": "Cream notebook with message",
+        "desc": "Soft cream notebook, printed cover reading 'Dream, plan, achieve'. Can be personalised with a name."
+      }
+    },
+    {
+      "sku": "marque-page-fleuri",
+      "cat": "agenda",
+      "price": 15,
+      "img": "/assets/images/agenda/marque-page-fleuri.webp",
+      "perso": false,
+      "fr": {
+        "name": "Marque-page fleuri à pompon",
+        "desc": "Marque-page en bois clair, illustrations et pompon rose. Un petit cadeau qui accompagne un livre."
+      },
+      "en": {
+        "name": "Floral bookmark with tassel",
+        "desc": "Light wood bookmark with illustrations and a pink tassel. A little gift to go with a book."
+      }
+    }
   ],
-  "featured": ["mug-custom", "agenda2025", "gift-pack", "keychain-boho"]
+  "featured": [
+    "mug-custom",
+    "agenda2025",
+    "gift-pack",
+    "keychain-boho"
+  ]
 }

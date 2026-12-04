@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lire-moi — tout mon travail Wonderdiina</title>
+<style>
+  :root { --creme:#f5efe6; --brun:#7a5c4a; --olive:#47543a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--creme); color:#3a332c; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; font-size:17px; line-height:1.65; }
+  main { max-width:840px; margin:0 auto; padding:46px 26px 90px; }
+  h1 { font-family:Georgia,serif; font-size:38px; line-height:1.15; margin:0 0 8px; color:#2f2a24; }
+  .sous { color:var(--brun); margin:0 0 32px; font-size:17px; }
+  h2 { font-family:Georgia,serif; font-size:25px; margin:42px 0 12px; padding-top:20px; border-top:1px solid #e0d5c5; color:#2f2a24; }
+  h2:first-of-type { border-top:0; padding-top:0; }
+  h3 { font-size:18px; margin:24px 0 8px; color:var(--olive); }
+  p { margin:0 0 14px; }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; background:#f0e7da; padding:2px 6px; border-radius:5px; font-size:.92em; }
+  .kbd { font-family:ui-monospace,monospace; background:#fff; border:1px solid #cfc3b2; border-bottom-width:2px; border-radius:5px; padding:1px 6px; font-size:.88em; }
+  ol, ul { margin:0 0 16px; padding-left:24px; }
+  li { margin:0 0 8px; }
+  table { width:100%; border-collapse:collapse; margin:14px 0 20px; font-size:16px; background:#fff; border-radius:10px; overflow:hidden; }
+  th, td { text-align:left; padding:11px 14px; border-bottom:1px solid #eee5d8; vertical-align:top; }
+  th { background:#efe6d8; font-size:13.5px; text-transform:uppercase; letter-spacing:.03em; color:#5b5249; }
+  tr:last-child td { border-bottom:0; }
+  .check { background:#f5faf6; border-left:4px solid #37624a; padding:13px 17px; border-radius:0 10px 10px 0; margin:16px 0; font-size:16px; }
+  .warn { background:#fdf6f4; border-left:4px solid #9d3d34; padding:13px 17px; border-radius:0 10px 10px 0; margin:16px 0; font-size:16px; }
+  .tip { background:#fbf3eb; border-left:4px solid var(--brun); padding:13px 17px; border-radius:0 10px 10px 0; margin:16px 0; font-size:16px; }
+  .dossier { background:#fff; border:1px solid #e0d5c5; border-radius:12px; padding:16px 20px; margin:12px 0; }
+  .dossier b { display:block; font-family:ui-monospace,monospace; font-size:15.5px; color:var(--olive); margin-bottom:4px; }
+  .dossier span { font-size:15.5px; color:#5b5249; }
+  .vert { color:#2f6b45; font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Lire-moi d'abord</h1>
+<p class="sous">Tout le travail sur Wonderdiina, rangé dans une seule archive.<br>
+Date de la sauvegarde : <strong>18 novembre 2026</strong> — site en ligne sur <strong>wonderdiina.com</strong>.</p>
+
+<div class="check"><b>L'essentiel :</b> ton site est en ligne, en HTTPS, avec ton logo, ton e-mail et ton
+numéro WhatsApp. Cette archive est ta <b>copie de sécurité personnelle</b> : garde-la sur ton Mac
+et sur une clé USB ou un disque externe. Si un jour ton ordinateur tombe en panne, tu ne perds rien.</div>
+
+<h2>Ce que contient l'archive</h2>
+
+<div class="dossier"><b>1-GUIDES/</b>
+  <span>Les modes d'emploi, à ouvrir en double-cliquant dessus. Commence par
+  <code>GUIDE-MAC-DEBUTANT.html</code> (tout le parcours, du téléchargement à la mise en ligne),
+  puis <code>CLOUDFLARE-PAS-A-PAS.html</code> (les réglages de sécurité).</span></div>
+
+<div class="dossier"><b>2-SITE-A-PUBLIER/</b>
+  <span>Le site complet : les 32 pages, les images, le logo, le catalogue des 26 produits,
+  et <code>build.py</code> qui reconstruit tout. C'est le dossier à ouvrir dans VS Code.
+  Ouvre <code>apercu.html</code> pour voir le site sans rien installer.</span></div>
+
+<div class="dossier"><b>3-PAQUETS-GITHUB/</b>
+  <span>Le site découpé en 4 paquets légers, pour le jour où tu devras le renvoyer sur GitHub
+  sans GitHub Desktop. Les 4 ensemble = le site entier.</span></div>
+
+<div class="dossier"><b>4-AUDIT-ET-CAPTURES/</b>
+  <span>L'audit de l'ancien site (ce qui n'allait pas, ce qui a été corrigé) et les captures d'écran
+  qui prouvent le rendu, sur ordinateur et sur téléphone.</span></div>
+
+<div class="dossier"><b>5-LOGO-ORIGINAL/</b>
+  <span>Ton logo d'origine, tel que tu me l'avais envoyé. Ne le modifie jamais : c'est la source.
+  Toutes les autres versions (petit logo, favicon, image de partage) en sont tirées.</span></div>
+
+<h2>Où est la vraie sauvegarde ?</h2>
+<p>La vraie sauvegarde de ton site, c'est <strong>GitHub</strong>. L'adresse :</p>
+<p><code>github.com/sadiko81-hub/wonderdiina-website</code></p>
+<p>Chaque version de ton site y est conservée <strong>pour toujours</strong>, avec son historique. Tu peux :</p>
+<ul>
+  <li>voir toutes les versions passées (<span class="kbd">History</span> sur n'importe quel fichier)</li>
+  <li>revenir en arrière à tout moment</li>
+  <li>télécharger une copie complète quand tu veux (<span class="kbd">Code</span> → <span class="kbd">Download ZIP</span>)</li>
+</ul>
+<div class="tip"><strong>Cette archive-ci est ta copie hors-ligne.</strong> Elle ne remplace pas GitHub :
+elle te protège si tu n'as plus accès à internet ou si tu perds tes mots de passe.</div>
+
+<h2>Comment remettre le site en ligne (si un jour il disparaît)</h2>
+<ol>
+  <li>Va sur <code>github.com/sadiko81-hub/wonderdiina-website</code></li>
+  <li>Vérifie que le fichier <code>CNAME</code> existe et contient <code>wonderdiina.com</code>
+      (s'il manque, le site renvoie une erreur 404)</li>
+  <li>Onglet <span class="kbd">Settings</span> → <span class="kbd">Pages</span> :
+      la source doit être la branche <strong>main</strong>, dossier <strong>/ (root)</strong></li>
+  <li>Onglet <span class="kbd">Actions</span> : vérifie que le dernier déploiement est vert</li>
+  <li>Cloudflare → <span class="kbd">Caching</span> → <span class="kbd">Purge Everything</span></li>
+  <li>Attends 2 minutes, ouvre le site en navigation privée</li>
+</ol>
+
+<h2>Les commandes utiles (dans le terminal de VS Code)</h2>
+<table>
+  <thead><tr><th>Commande</th><th>Ce qu'elle fait</th></tr></thead>
+  <tbody>
+    <tr><td><code>python3 build.py</code></td><td>reconstruit les 32 pages après une modification du catalogue</td></tr>
+    <tr><td><code>python3 tools/verifier-tout.py</code></td><td>contrôle tout le site et affiche un verdict</td></tr>
+    <tr><td><code>python3 tools/changer-coordonnees.py --email … --whatsapp …</code></td><td>change l'e-mail et le WhatsApp partout</td></tr>
+    <tr><td><code>python3 make-preview.py</code></td><td>régénère <code>apercu.html</code> (le site visible sans serveur)</td></tr>
+  </tbody>
+</table>
+
+<h2>Les coordonnées installées partout</h2>
+<table>
+  <tbody>
+    <tr><td style="width:38%"><strong>E-mail (boutique)</strong></td><td><code>wonderdiina@gmail.com</code></td></tr>
+    <tr><td><strong>WhatsApp</strong></td><td><code>+212 6 00 49 91 20</code> — format lien : <code>wa.me/212600499120</code></td></tr>
+    <tr><td><strong>Ville</strong></td><td>Agadir, Maroc</td></tr>
+    <tr><td><strong>Domaine</strong></td><td>wonderdiina.com</td></tr>
+    <tr><td><strong>Livraison offerte</strong></td><td>à partir de 500 MAD au Maroc</td></tr>
+  </tbody>
+</table>
+<div class="warn"><strong>Ne remets jamais l'ancienne adresse <code>hello@wonderdiina.com</code> :</strong>
+elle n'existe pas et les messages s'y perdraient.</div>
+
+<h2>Ce qui reste à faire, sans urgence</h2>
+<table>
+  <thead><tr><th>Tâche</th><th>Quand</th></tr></thead>
+  <tbody>
+    <tr><td><strong>ICE, RC et adresse</strong> dans les mentions légales (obligatoire au Maroc)</td>
+        <td>dès que tes papiers sont prêts</td></tr>
+    <tr><td><strong>Mesurer les visites</strong> : Cloudflare Web Analytics + Google Search Console</td>
+        <td>quand tu veux, 10 minutes</td></tr>
+    <tr><td><strong>Paiement en ligne</strong> : Stripe Payment Links, puis Shopify si le volume grossit</td>
+        <td>quand les commandes WhatsApp deviennent nombreuses</td></tr>
+    <tr><td><strong>Étoffer le catalogue</strong> : de 26 à 40-60 produits</td>
+        <td>au fil des créations</td></tr>
+    <tr><td><strong>Nettoyer le dépôt GitHub</strong> (fichiers de guide visibles publiquement)</td>
+        <td>facultatif</td></tr>
+  </tbody>
+</table>
+
+<h2>Trois règles à retenir</h2>
+<ol>
+  <li><strong>Ne modifie jamais les pages HTML à la main.</strong> On modifie <code>data/catalog.json</code>,
+      <code>build.py</code> ou <code>src/</code>, puis on lance <code>python3 build.py</code>.</li>
+  <li><strong>Vérifie avant de publier :</strong> <code>python3 tools/verifier-tout.py</code> doit afficher
+      une seule ⚠ (les mentions légales) et aucune ✗.</li>
+  <li><strong>Fais la branche de sauvegarde avant chaque grosse modification.</strong> Et si quelque chose
+      casse : GitHub → Branches → <code>sauvegarde-avant-v2</code> → Restore. Retour en 2 minutes.</li>
+</ol>
+
+<div class="check"><b>Un dernier mot :</b> tu es partie d'un site qui chargeait une vidéo de 12 Mo et un logo de
+304 mégapixels, et tu as maintenant un site de 6,5 Mo, en HTTPS, avec un panier qui fonctionne et deux langues.
+C'est un vrai travail de professionnelle. Garde cette archive, et reviens quand tu veux pour la suite. 🌿</div>
+
+</main>
+</body>
+</html>

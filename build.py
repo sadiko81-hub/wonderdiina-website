@@ -1159,6 +1159,15 @@ HEADERS = """# En-têtes HTTP — à utiliser sur Netlify / Cloudflare Pages (fi
 """
 
 
+CNAME_DOMAIN = "wonderdiina.com"
+
+
+def write_cname():
+    """Fichier CNAME : indispensable pour que GitHub Pages serve le domaine
+    personnalisé. Sans lui, wonderdiina.com renvoie une erreur 404."""
+    open(os.path.join(ROOT, "CNAME"), "w", encoding="utf-8").write(CNAME_DOMAIN + "\n")
+
+
 def write_robots():
     open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8").write(
         "User-agent: *\nAllow: /\nDisallow: /checkout.html\nDisallow: /en/checkout.html\n"
@@ -1227,6 +1236,7 @@ def main():
 
     write_logo_svg()
     write_og_image()
+    write_cname()
     write_robots()
     open(os.path.join(ROOT, "_headers"), "w", encoding="utf-8").write(HEADERS)
 

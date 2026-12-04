@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajouter un produit — Wonderdiina</title>
+<style>
+  :root { --creme:#f5efe6; --brun:#7a5c4a; --olive:#47543a; --rouge:#9d3d34; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--creme); color:#3a332c; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; font-size:17px; line-height:1.65; }
+  main { max-width:850px; margin:0 auto; padding:46px 26px 90px; }
+  h1 { font-family:Georgia,serif; font-size:37px; line-height:1.15; margin:0 0 8px; color:#2f2a24; }
+  .sous { color:var(--brun); margin:0 0 30px; }
+  h2 { font-family:Georgia,serif; font-size:24px; margin:42px 0 12px; padding-top:20px; border-top:1px solid #e0d5c5; color:#2f2a24; }
+  h2:first-of-type { border-top:0; padding-top:0; }
+  h3 { font-size:18px; margin:24px 0 8px; color:var(--olive); }
+  p { margin:0 0 14px; }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; background:#f0e7da; padding:2px 6px; border-radius:5px; font-size:.9em; }
+  pre { background:#2f2a24; color:#f0e7da; padding:16px 18px; border-radius:10px; overflow-x:auto; font-size:13.5px; line-height:1.6; margin:14px 0; }
+  pre code { background:none; color:inherit; padding:0; font-size:inherit; }
+  .kbd { font-family:ui-monospace,monospace; background:#fff; border:1px solid #cfc3b2; border-bottom-width:2px; border-radius:5px; padding:1px 6px; font-size:.86em; }
+  ol, ul { margin:0 0 16px; padding-left:24px; }
+  li { margin:0 0 9px; }
+  table { width:100%; border-collapse:collapse; margin:14px 0 20px; font-size:16px; background:#fff; border-radius:10px; overflow:hidden; }
+  th, td { text-align:left; padding:11px 14px; border-bottom:1px solid #eee5d8; vertical-align:top; }
+  th { background:#efe6d8; font-size:13.5px; text-transform:uppercase; letter-spacing:.03em; color:#5b5249; }
+  tr:last-child td { border-bottom:0; }
+  .check { background:#f5faf6; border-left:4px solid #37624a; padding:13px 17px; border-radius:0 10px 10px 0; margin:16px 0; font-size:16px; }
+  .warn { background:#fdf6f4; border-left:4px solid var(--rouge); padding:13px 17px; border-radius:0 10px 10px 0; margin:16px 0; font-size:16px; }
+  .tip { background:#fbf3eb; border-left:4px solid var(--brun); padding:13px 17px; border-radius:0 10px 10px 0; margin:16px 0; font-size:16px; }
+  .n { display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; border-radius:50%; background:var(--olive); color:#fff; font-weight:600; font-size:15px; margin-right:10px; vertical-align:-6px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Ajouter un produit ou un coffret</h1>
+<p class="sous">Une commande, 30 secondes. Le script fait tout : image, fiche, catalogue, reconstruction du site.</p>
+
+<div class="check"><b>Ce dont tu as besoin :</b> la <b>photo</b> du produit (JPG ou PNG, la plus grande possible),
+le <b>prix</b> en MAD, un <b>nom</b> en français et en anglais, et une <b>description</b> d'une phrase dans les deux langues.</div>
+
+<h2><span class="n">1</span>Mettre la photo sur le Bureau</h2>
+<p>Renomme-la simplement, sans accent ni espace. Par exemple : <code>mon-pack.jpg</code></p>
+<div class="tip"><strong>La photo idéale :</strong> format vertical (portrait), au moins 1000 px de haut,
+sur un fond uni ou une table en bois. C'est ce qui se marie le mieux avec le reste du site.</div>
+
+<h2><span class="n">2</span>Ouvrir le terminal de VS Code</h2>
+<p>Dans VS Code, sur le dossier <code>wonderdiina-v2</code> : menu <span class="kbd">Terminal</span> → <span class="kbd">New Terminal</span>.
+Tu dois voir <code>wonderdiina-v2 %</code>.</p>
+
+<h2><span class="n">3</span>Coller la commande (un seul bloc)</h2>
+<p>Modifie uniquement ce qui est entre guillemets et les nombres. Puis <span class="kbd">Entrée</span>.</p>
+<pre><code>python3 tools/ajouter-produit.py \
+  --photo ~/Desktop/mon-pack.jpg \
+  --sku pack-ramadan \
+  --cat packages \
+  --price 180 \
+  --nom-fr "Coffret Ramadan" \
+  --nom-en "Ramadan gift set" \
+  --desc-fr "Un mug, un carnet et un marque-page, dans une boîte cadeau." \
+  --desc-en "A mug, a notebook and a bookmark in a gift box."</code></pre>
+
+<h3>Les 3 lignes à bien comprendre</h3>
+<table>
+  <tbody>
+    <tr><td style="width:22%"><code>--sku</code></td><td>l'identifiant interne : <b>minuscules, sans accent, sans espace</b>, tirets autorisés. Il ne doit jamais exister deux fois.</td></tr>
+    <tr><td><code>--cat</code></td><td>la catégorie, parmi : <code>agenda</code>, <code>mugs</code>, <code>tshirts</code>, <code>keychains</code>, <code>gifts</code>, <code>packages</code></td></tr>
+    <tr><td><code>--price</code></td><td>le prix en MAD, chiffres seulement. Si le prix varie selon la taille, utilise plutôt <code>--price-from 90</code> (« à partir de 90 MAD »).</td></tr>
+  </tbody>
+</table>
+
+<h3>Options supplémentaires (facultatives)</h3>
+<table>
+  <thead><tr><th>Option</th><th>Effet</th></tr></thead>
+  <tbody>
+    <tr><td><code>--perso-max 24</code></td><td>nombre de caractères de personnalisation. <code>0</code> = produit non personnalisable. Par défaut 24.</td></tr>
+    <tr><td><code>--featured</code></td><td>place le produit en vedette sur la page d'accueil</td></tr>
+    <tr><td><code>--dry-run</code></td><td>montre le résumé <b>sans rien écrire</b> : idéal pour vérifier avant</td></tr>
+  </tbody>
+</table>
+
+<h2><span class="n">4</span>Lire le résultat</h2>
+<pre><code>  ✓ image créée : assets/images/packages/pack-ramadan.webp  (87 Ko)
+  ✓ vignette    : assets/images/packages/pack-ramadan-700.webp  (46 Ko)
+  ✓ fiche ajoutée dans data/catalog.json  (sauvegarde : catalog.json.bak)
+    catalogue : 27 produits
+
+  → reconstruction du site…
+    ✓ Site généré : 44 entrées à la racine
+
+  PRODUIT AJOUTÉ ✓</code></pre>
+<p>Le script crée <strong>deux versions</strong> de ta photo (une grande, une vignette), les compresse
+sous 300 Ko, ajoute la fiche dans les deux langues, et reconstruit les 32 pages.</p>
+
+<h2><span class="n">5</span>Vérifier et regarder</h2>
+<pre><code>python3 tools/verifier-tout.py</code></pre>
+<p>Tu dois voir <code>✓ catalogue valide — 27 produits</code> et <strong>aucune ligne ✗</strong>.
+Puis clic droit sur la page de la catégorie (<code>packages.html</code>) → <span class="kbd">Open with Live Server</span> :
+ton nouveau coffret apparaît dans la grille.</p>
+
+<h2><span class="n">6</span>Publier</h2>
+<p>Seulement si tout te plaît :</p>
+<ol>
+  <li><strong>GitHub Desktop</strong> : tu vois les fichiers modifiés</li>
+  <li>Résumé : <code>Ajout coffret Ramadan</code></li>
+  <li><span class="kbd">Commit to main</span> → <span class="kbd">Push origin</span></li>
+  <li>Cloudflare → <span class="kbd">Caching</span> → <span class="kbd">Purge Everything</span></li>
+</ol>
+
+<h2>Si quelque chose ne va pas</h2>
+<table>
+  <thead><tr><th>Message</th><th>Ce que ça veut dire</th></tr></thead>
+  <tbody>
+    <tr><td><code>Pillow manquant</code></td><td>tape <code>pip3 install Pillow</code> et relance</td></tr>
+    <tr><td><code>photo introuvable</code></td><td>le chemin après <code>--photo</code> est faux. Vérifie le nom exact dans le Finder.</td></tr>
+    <tr><td><code>catégorie inconnue</code></td><td>le <code>--cat</code> n'existe pas : choisis parmi les 6 valeurs ci-dessus</td></tr>
+    <tr><td><code>un produit avec le sku … existe déjà</code></td><td>choisis un autre <code>--sku</code></td></tr>
+    <tr><td>Rien ne se passe après Entrée</td><td>le <code>\</code> en fin de ligne doit être le dernier caractère, sans espace après</td></tr>
+  </tbody>
+</table>
+
+<div class="check"><b>Retour arrière :</b> le script sauvegarde toujours l'ancien catalogue dans
+<code>data/catalog.json.bak</code>. Pour annuler : <code>cp data/catalog.json.bak data/catalog.json</code>
+puis <code>python3 build.py</code>.</div>
+
+<div class="tip"><strong>Le plus simple :</strong> envoie-moi la photo, le prix, et une phrase de description.
+Je te renvoie la commande exacte, prête à coller — tu n'auras qu'à appuyer sur Entrée. C'est aussi valable
+si tu veux ajouter 5 produits d'un coup.</div>
+
+</main>
+</body>
+</html>
