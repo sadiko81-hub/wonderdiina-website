@@ -358,8 +358,11 @@ def favicon_tags(lang):
 
 def head(lang, page_key, title, desc, path, extra_ld=None):
     t = TEXTS[lang]
-    canonical = SITE + path
-    alt = SITE + other_url(path, lang)
+    # path est relatif (ex. mugs.html ou ../mugs.html), pas une URL absolue.
+    filename = path.removeprefix("../").lstrip("/")
+    url_fr = A(filename)
+    url_en = A("en/" + filename)
+    canonical = url_fr if lang == "fr" else url_en
     ld_product = ""
     if extra_ld:
         ld_product = f'\n  <script type="application/ld+json">{json.dumps(extra_ld, ensure_ascii=False)}</script>'
@@ -383,9 +386,9 @@ def head(lang, page_key, title, desc, path, extra_ld=None):
   <title>{title}</title>
   <meta name="description" content="{desc}">
   <link rel="canonical" href="{canonical}">
-  <link rel="alternate" hreflang="fr" href="{SITE}{path if lang == 'fr' else other_url(path, lang)}">
-  <link rel="alternate" hreflang="en" href="{SITE}{'/en' + path if lang == 'fr' else path}">
-  <link rel="alternate" hreflang="x-default" href="{SITE}{path if lang == 'fr' else other_url(path, lang)}">
+  <link rel="alternate" hreflang="fr" href="{url_fr}">
+  <link rel="alternate" hreflang="en" href="{url_en}">
+  <link rel="alternate" hreflang="x-default" href="{url_fr}">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Wonderdiina">
